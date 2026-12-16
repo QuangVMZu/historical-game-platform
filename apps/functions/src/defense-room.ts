@@ -24,7 +24,8 @@ import {
 } from '../../../packages/contracts/src/defense-room'
 import { accepted, official, summary, type Accepted } from './defense-room-stats'
 import { readDefenseRelease, assertDefensePublished, listDefenseReleases } from './defense-content'
-import { control, join, fresh, dispatch } from './room-service'
+import { control, join, fresh } from './room-core'
+import { dispatch } from './dispatch'
 import { mirror, reconcile, deferred, type PrivateRoom } from './projection'
 import { consume } from './policy'
 import { Failure } from './errors'
@@ -348,7 +349,9 @@ export async function defenseRoom(
       ref.collection('matches').doc(r.matchIds![chapter]),
     active = (r: Classroom) => (r.linked ? match(r).collection('attempts') : attempts),
     grid = ref.collection('sealed').doc('grid')
-  if (known24(db, id) || (await ref.get()).get('room.pacing.version') === '2.4')
+  const currentRoom = known24(db, id) ? undefined : await ref.get()
+  if (currentRoom && !currentRoom.exists) throw new Failure(404, 'room')
+  if (!currentRoom || currentRoom.get('room.pacing.version') === '2.4')
     return handle24(
       db,
       id,

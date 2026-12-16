@@ -13,7 +13,7 @@ import { toTime, type SharedRow } from '../../../packages/contracts/src/pacing24
 import { advance, waveTicks } from '../../../packages/game-rules/src/defense'
 import { createAttempt, ensure, move, play, stop, type Deck, type Attempt } from './defense-room-state'
 import { accepted, summary, official, type Accepted } from './defense-room-stats'
-import { control, join } from './room-service'
+import { control, join } from './room-core'
 import type { PrivateRoom } from './projection'
 import { Failure } from './errors'
 

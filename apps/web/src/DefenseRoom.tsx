@@ -578,7 +578,7 @@ function useRoom(session: ClassroomSession, id: string) {
           mutation ? pending.current?.key : undefined,
         )
         if (seq !== serial.current) return
-        if (cmd.type === 'LEAVE') {
+        if (cmd.type === 'LEAVE' || (import.meta.env.ONLINE && cmd.type === 'ARCHIVE')) {
           navigate('/classroom')
           return
         }
@@ -1128,9 +1128,31 @@ function Board({ session, id }: { session: ClassroomSession; id: string }) {
             )}
             {owner && projector && <button onClick={() => project(false)}>Thu nhỏ</button>}
             {owner && !projector && r.state !== 'ARCHIVED' && (
-              <button disabled={busy} onClick={() => manage('ARCHIVE')}>
-                Lưu trữ phòng
-              </button>
+              <div>
+                {import.meta.env.ONLINE && (
+                  <p role="status">
+                    Kết quả chỉ ở trong bộ nhớ
+                    {r.finalizedAt
+                      ? ' đến ' + new Date(r.finalizedAt + 7200000).toLocaleString('vi-VN')
+                      : ''}
+                    . Xuất CSV hoặc XLSX trước khi đóng phòng hay tắt máy chủ.
+                  </p>
+                )}
+                <button
+                  disabled={busy}
+                  onClick={() => {
+                    if (
+                      !import.meta.env.ONLINE ||
+                      confirm(
+                        'Đóng phòng sẽ xóa vĩnh viễn kết quả và các lượt thi. Bạn đã tải tệp cần giữ và muốn tiếp tục?',
+                      )
+                    )
+                      manage('ARCHIVE')
+                  }}
+                >
+                  {import.meta.env.ONLINE ? 'Đóng và xóa phòng' : 'Lưu trữ phòng'}
+                </button>
+              </div>
             )}
             <Link className="class-return" to="/classroom">
               Về phòng học <ArrowRight />

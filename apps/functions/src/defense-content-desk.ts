@@ -24,7 +24,7 @@ import {
   type DeskDefenseInput,
   type DraftState,
 } from '../../../packages/contracts/src/defense-content-editor'
-import { deskTransaction } from './desk'
+import { deskTransaction } from './transaction'
 import { consume } from './policy'
 import { Failure } from './errors'
 import {

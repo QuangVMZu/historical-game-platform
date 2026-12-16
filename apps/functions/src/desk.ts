@@ -98,22 +98,8 @@ async function checkFiles(tx: Transaction, db: Firestore, items: Draft['items'])
 }
 // The emulator may discard a transaction on contended reads (gRPC 3, not ABORTED).
 // Only re-enter this specific case, with the same rate bucket and receipt key.
-export async function deskTransaction<T>(db: Firestore, work: (tx: Transaction) => Promise<T>) {
-  for (let n = 0; ; n++) {
-    try {
-      return await db.runTransaction(work)
-    } catch (e) {
-      if (
-        n >= 2 ||
-        !(e instanceof Error) ||
-        !('code' in e) ||
-        e.code !== 3 ||
-        !e.message.includes('Transaction is invalid or closed')
-      )
-        throw e
-    }
-  }
-}
+import { deskTransaction } from './transaction'
+export { deskTransaction }
 export async function desk(
   db: Firestore,
   auth: Auth,

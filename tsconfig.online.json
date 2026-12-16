@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "apps/web/src",
+    "apps/web/vite.config.ts",
+    "packages/**/*.ts",
+    "apps/functions/src/room-core.ts",
+    "apps/functions/src/event24.ts",
+    "apps/functions/src/event-store24.ts",
+    "apps/functions/src/defense-room.ts",
+    "apps/functions/src/defense.ts",
+    "apps/functions/src/classroom23.ts",
+    "scripts/online/offline.d.ts"
+  ]
+}

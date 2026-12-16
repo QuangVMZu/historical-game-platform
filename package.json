@@ -64,7 +64,18 @@
     "v23:restore": "node scripts/v23/cli.mjs restore",
     "v23:migrate": "node scripts/v23/cli.mjs migrate",
     "v23:api": "node scripts/v23/cli.mjs api",
-    "build:service": "esbuild apps/functions/src/standalone.ts --bundle --platform=node --target=node22 --packages=external --outfile=apps/functions/lib/standalone.js"
+    "build:service": "esbuild apps/functions/src/standalone.ts --bundle --platform=node --target=node22 --packages=external --outfile=apps/functions/lib/standalone.js",
+    "online:prepare": "node scripts/online/cli.mjs prepare",
+    "online:staff": "node scripts/online/cli.mjs staff",
+    "online:doctor": "node scripts/online/cli.mjs doctor",
+    "online:start": "node scripts/online/cli.mjs start",
+    "online:status": "node scripts/online/cli.mjs status",
+    "online:stop": "node scripts/online/cli.mjs stop",
+    "ci:web": "node scripts/online/ci.mjs",
+    "build:web:online": "node scripts/online/web.mjs build",
+    "stage:web:online": "node scripts/online/web.mjs stage",
+    "test:online": "node --test tests/online/*.test.mjs",
+    "test:online:load": "node tests/online/rehearsal.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.11.0",
@@ -72,6 +83,7 @@
     "@firebase/rules-unit-testing": "5.0.0",
     "@fontsource/be-vietnam-pro": "5.2.7",
     "@fontsource/noto-serif": "5.2.7",
+    "@node-rs/argon2": "2.2.2",
     "@tailwindcss/vite": "4.1.18",
     "@testing-library/react": "16.3.2",
     "@testing-library/user-event": "14.6.1",

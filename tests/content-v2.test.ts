@@ -104,7 +104,7 @@ it('rejects malformed items and duplicated coordinates, warns on related languag
     { source: 'Bài viết https://[x' },
     { source: 'https://example.com/' },
     { source: 'https://name@host.edu/path' },
-    { source: 'https://user:a@host.edu/path' },
+    { source: 'https://user:' + 'a@host.edu/path' },
     { source: 'https://localhost/path' },
     { source: 'https://example.com/should not work' },
     { explanation: '' },

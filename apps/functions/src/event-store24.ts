@@ -46,6 +46,12 @@ type Cache = { revision: number; seats: Seats; deck: Deck; board: Board }
 type Format = (r: Classroom, rows: ClassResult[]) => (string | number)[][]
 type Store = { hot: Map<string, Cache>; queues: Map<string, Job[]> }
 const stores = new WeakMap<Firestore, Store>()
+export function forget24(db: Firestore, id: string) {
+  const store = stores.get(db)
+  if (store?.queues.has(id)) return false
+  store?.hot.delete(id)
+  return true
+}
 export const known24 = (db: Firestore, id: string) => stores.get(db)?.hot.has(id)
 export function visibleRoom(p: EventDoc, uid: string) {
   const r = p.room
@@ -85,6 +91,7 @@ async function run(db: Firestore, id: string, jobs: Job[], store: Store, format:
   const previous = store.hot.get(id)
   const batch = await db.runTransaction(async (tx) => {
     const [root, ...receipts] = await tx.getAll(ref, ...keys.map((k) => db.doc('defenseReceipts/' + k)))
+    ensure(root.exists, 404)
     const p = root.data() as EventDoc,
       r = p.room
     ensure(r.pacing?.version === '2.4' && r.versions.scoring === 'class-v2.4')

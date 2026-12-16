@@ -8,7 +8,7 @@ import { standings } from '../../../packages/game-rules/src/education'
 import type { Stored } from './session'
 import type { PrivateRoom } from './projection'
 import { Failure } from './errors'
-import { normalize } from './questions'
+import { normalize } from './normalize'
 export function cell(value: string | number) {
   if (typeof value === 'number') return value
   return /^[\s\uFEFF]*[=+@-]/.test(value) ? "'" + value : value

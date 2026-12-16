@@ -10,7 +10,10 @@ export type Identity = {
   guest?: boolean
 }
 export const useIdentity = create<Identity>(() => ({ me: null, loading: true, error: '' }))
-const expired = 'Phiên đã hết hạn hoặc bị thu hồi. Hãy đăng nhập lại.'
+const apiVersion = import.meta.env.ONLINE ? '2.4-pc1' : '2.3'
+const expired = import.meta.env.ONLINE
+  ? 'Phiên đã hết hạn hoặc máy chủ đã khởi động lại. Phòng cũ trong bộ nhớ không thể khôi phục sau khi máy chủ tắt. Hãy đăng nhập lại.'
+  : 'Phiên đã hết hạn hoặc bị thu hồi. Hãy đăng nhập lại.'
 const stale = 'Giao diện và máy chủ khác phiên bản. Hãy tải lại trang trước khi tiếp tục.'
 const unavailable = 'Chưa kết nối được máy chủ. Kiểm tra dịch vụ rồi thử lại.'
 export class ApiError extends Error {
@@ -28,6 +31,8 @@ function explain(path: string, status: number, message: string) {
   if (status === 401 && path === '/auth/login')
     return 'Email hoặc mật khẩu chưa đúng. Kiểm tra tài khoản của đúng môi trường.'
   if (status === 401) return expired
+  if (import.meta.env.ONLINE && status === 404 && path === '/rooms/defense')
+    return 'Không tìm thấy phòng. Phòng đã đóng, hết hạn hoặc máy chủ đã khởi động lại.'
   if (path === '/auth/register' && status < 500)
     return 'Chưa thể tạo tài khoản. Hãy kiểm tra thông tin hoặc dùng tài khoản sẵn có.'
   if (path.startsWith('/auth/'))
@@ -51,7 +56,7 @@ export function services() {
     const res = await fetch(sync ? path : '/api/v1' + path, {
       method: body ? (path === '/me' ? 'PATCH' : 'POST') : 'GET',
       headers: {
-        'X-An-Binh': '2.3',
+        'X-An-Binh': apiVersion,
         ...(body ? { 'Content-Type': 'application/json', 'Idempotency-Key': key } : {}),
       },
       signal: AbortSignal.timeout(sync ? 3000 : 12000),
@@ -62,7 +67,7 @@ export function services() {
     }).catch(() => {
       throw new ApiError(0, unavailable)
     })
-    if (res.status < 500 && res.headers.get('X-An-Binh-Version') !== '2.3') {
+    if (res.status < 500 && res.headers.get('X-An-Binh-Version') !== apiVersion) {
       if (seq === version) fail(stale)
       throw new ApiError(res.status, stale)
     }

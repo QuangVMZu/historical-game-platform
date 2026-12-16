@@ -623,3 +623,17 @@ input[type='checkbox'] {
     width: 28px;
   }
 }
+
+.ab-closed {
+ min-height:100dvh; display:grid; align-items:center; color:#fff9e9;
+ background:linear-gradient(90deg,rgba(9,31,23,.96),rgba(13,33,25,.83) 38%,rgba(10,32,14,.15)),url('/truong-son-high.webp') center/cover;
+ padding:clamp(1.5rem,8vw,10rem);
+}
+.ab-closed section{max-width:31rem;text-shadow:0 2px 8px #0b201c}
+.ab-closed section>div{display:flex;gap:1rem;align-items:center;letter-spacing:.15em;font-size:.85rem;font-weight:700}
+.ab-closed img{width:2.7rem}
+.ab-closed h1{font:700 clamp(2.65rem,7vw,5.7rem)/1.1 'Noto Serif',serif;letter-spacing:-.05em;margin:2rem 0}
+.ab-closed h1 em{color:#f6c880}
+.ab-closed h2{font-size:1.45rem}
+.ab-closed p{line-height:1.75;margin:.5rem 0 1.6rem}
+@media(max-width:700px){.ab-closed{background-image:linear-gradient(#0c291d99,#0c291df2),url('/truong-son-medium.webp')}}

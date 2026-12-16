@@ -226,6 +226,7 @@ export function destination(next: string | null) {
     )
   )
     return next
+  if (/^\/classroom\/[a-zA-Z0-9]{20}\?project=1$/.test(next)) return next
   if (/^\/rooms\?code=[A-Z0-9]{6}(?:&watch=1)?$/.test(next)) return next
   if (/^\/classroom\?tab=(?:create|open|results)$/.test(next)) return next
   if (/^\/classroom\?(?:tab=join(?:&code=[A-Z0-9]{6})?|code=[A-Z0-9]{6})(?:&watch=1)?$/.test(next))
@@ -239,7 +240,8 @@ function CredentialFields({ register = false }: { register?: boolean }) {
     <>
       {environment && (
         <small className="ab-environment">
-          {environment.local ? 'Chỉ máy này' : 'Trực tuyến'} · {environment.projectId} · V2.3
+          {environment.local ? 'Chỉ máy này' : 'Trực tuyến'} · {environment.projectId} ·{' '}
+          {import.meta.env.ONLINE ? 'V2.4' : 'V2.3'}
         </small>
       )}
       <label>
@@ -263,7 +265,9 @@ function CredentialFields({ register = false }: { register?: boolean }) {
 function accessError(error: unknown, operator = false) {
   const message =
     error instanceof ApiError ? error.message : 'Không thể kết nối. Hãy kiểm tra dịch vụ và thử lại.'
-  return operator ? message + ' Người vận hành có thể kiểm tra bằng pnpm.cmd staff:status.' : message
+  return operator && !import.meta.env.ONLINE
+    ? message + ' Người vận hành có thể kiểm tra bằng pnpm.cmd staff:status.'
+    : message
 }
 
 function Enter({ session, mode }: Props & { mode: 'guest' | 'login' | 'register' }) {
@@ -308,9 +312,14 @@ function Enter({ session, mode }: Props & { mode: 'guest' | 'login' | 'register'
         <button className="cta" disabled={busy}>
           {busy ? 'Đang kết nối…' : title} <ArrowRight size={18} />
         </button>
-        <Link className="textlink" to={(mode === 'register' ? '/login' : '/register') + location.search}>
-          {mode === 'register' ? 'Đã có tài khoản? Đăng nhập' : 'Tạo tài khoản mới'}
-        </Link>
+        {!import.meta.env.ONLINE && (
+          <Link
+            className="textlink"
+            to={(mode === 'register' ? '/login' : '/register') + location.search}
+          >
+            {mode === 'register' ? 'Đã có tài khoản? Đăng nhập' : 'Tạo tài khoản mới'}
+          </Link>
+        )}
         {mode === 'login' && (
           <Link className="textlink" to={'/guest' + location.search}>
             Dùng phiên khách
@@ -340,7 +349,23 @@ function JoinGuest({ session }: Props) {
       <Panel title="Vào phòng thi">
         {error ? (
           <>
-            <p role="alert">Chưa tạo được phiên tham gia. Kiểm tra dịch vụ cục bộ.</p>
+            <p role="alert">
+              {import.meta.env.ONLINE
+                ? 'Phiên cũ đã kết thúc hoặc máy chủ chưa sẵn sàng. Kiểm tra lại với giảng viên.'
+                : 'Chưa tạo được phiên tham gia. Kiểm tra dịch vụ cục bộ.'}
+            </p>
+            {import.meta.env.ONLINE && (
+              <button
+                onClick={() =>
+                  void session
+                    .logout()
+                    .then(() => location.assign('/classroom?tab=join'))
+                    .catch(() => fail(true))
+                }
+              >
+                Bỏ phiên cũ và vào lại
+              </button>
+            )}
             <button
               className="cta"
               onClick={() => {
@@ -434,7 +459,7 @@ function Staff({ session }: Props) {
                 </Link>
               </>
             )}
-            {me.role === 'admin' && (
+            {!import.meta.env.ONLINE && me.role === 'admin' && (
               <Link className="textlink" to="/admin">
                 Quản trị hệ thống
               </Link>
@@ -564,7 +589,7 @@ function MyProfile({ session, me }: { session: Services; me: Profile }) {
             Biên tập nội dung
           </Link>
         )}
-        {me.role === 'admin' && (
+        {!import.meta.env.ONLINE && me.role === 'admin' && (
           <Link className="textlink" to="/admin">
             Quản trị hệ thống
           </Link>
@@ -657,6 +682,11 @@ export function App({ session }: Props) {
     document.title =
       pathname === '/legacy' ? 'Hành trình Thống Nhất · V1' : section + ' · An Bình · MLN131'
   }, [pathname])
+  if (
+    import.meta.env.ONLINE &&
+    /^\/(?:register|legacy|campaigns|rooms|admin(?!\/defense))/.test(pathname)
+  )
+    return <Navigate replace to="/" />
   if (pathname === '/admin/defense' && !loading && !error)
     return me && ['admin', 'reviewer', 'editor'].includes(me.role) ? (
       <Suspense fallback={<main>Đang mở lưới…</main>}>
@@ -671,6 +701,7 @@ export function App({ session }: Props) {
       (!me || !['host', 'admin'].includes(me.role))
     )
       return staffLogin
+    if (!me && params.has('project')) return staffLogin
     if (!me) return <JoinGuest session={session} />
     return (
       <Suspense fallback={<main>Đang mở lớp…</main>}>

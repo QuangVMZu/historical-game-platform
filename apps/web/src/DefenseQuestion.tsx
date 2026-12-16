@@ -72,7 +72,13 @@ function Slot({
   const multi = required > 1
   const cache = 'an-binh:choice:' + (attempt ? attempt + ':' : '') + q.id
   const [selection, select] = useState<string[]>(() => {
-    if (feedback || onDismissPreview || (remaining !== undefined && remaining <= 0)) return []
+    if (
+      import.meta.env.ONLINE ||
+      feedback ||
+      onDismissPreview ||
+      (remaining !== undefined && remaining <= 0)
+    )
+      return []
     try {
       const stored: unknown = JSON.parse(sessionStorage.getItem(cache) ?? '[]')
       if (
@@ -113,7 +119,7 @@ function Slot({
   }, [busy, !!feedback, error])
 
   useLayoutEffect(() => {
-    if (onDismissPreview) return
+    if (import.meta.env.ONLINE || onDismissPreview) return
     try {
       if (timeout || feedback || !selection.length) sessionStorage.removeItem(cache)
       else sessionStorage.setItem(cache, JSON.stringify(selection))

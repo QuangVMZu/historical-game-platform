@@ -13,8 +13,8 @@ import {
   submission,
 } from '../../../packages/game-rules/src/education'
 import { Failure } from './errors'
-export const normalize = (value: string) =>
-  value.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('vi')
+import { normalize } from './normalize'
+export { normalize }
 const label = z.string().trim().min(1).max(500)
 const distinct = z
   .array(label)
