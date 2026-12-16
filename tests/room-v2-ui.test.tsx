@@ -120,12 +120,12 @@ it.each([true, false])('routes the V1 sample through its original path, spectato
     return <output>{route.pathname + route.search}</output>
   }
   render(
-    <MemoryRouter initialEntries={['/classroom?code=vnr202']}>
+    <MemoryRouter initialEntries={['/classroom?code=vnr202' + (watch ? '&watch=1' : '')]}>
       <Destination />
       <DefenseRoom session={session} />
     </MemoryRouter>,
   )
-  if (watch) fireEvent.click(await screen.findByRole('checkbox'))
+  expect(screen.queryByRole('checkbox')).toBeNull()
   await click('Tham gia')
   expect(screen.getByText('/rooms?code=VNR202' + (watch ? '&watch=1' : ''))).toBeTruthy()
   expect(request.mock.calls.every(([, cmd]) => cmd.type === 'HISTORY')).toBe(true)

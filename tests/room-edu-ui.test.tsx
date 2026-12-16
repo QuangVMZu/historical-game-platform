@@ -431,13 +431,14 @@ it.each([
   async (state, locked, occupied, allowSpectators, watch, pattern) => {
     const f = mock()
     Object.assign(f.lookup, { state, locked, occupied, allowSpectators, protected: false })
-    mount(f, '/classroom?tab=join&code=ABC234')
+    mount(f, '/classroom?tab=join&code=ABC234' + (watch ? '&watch=1' : ''))
     await screen.findByText(/45 chỗ/)
     pick('Biệt danh', 'Bình')
-    if (watch) fireEvent.click(screen.getByLabelText('Chỉ xem và trình chiếu'))
+    expect(screen.queryByRole('checkbox')).toBeNull()
     f.request.mockRejectedValueOnce(Error('Lỗi.'))
     click('Tham gia')
     expect((await screen.findByRole('alert')).textContent).toMatch(pattern)
+    expect(f.request.mock.calls.at(-1)?.[1]).toMatchObject({ type: 'JOIN', watch })
   },
 )
 it('requires a room password only when needed, normalizes a name and respects authoritative errors', async () => {

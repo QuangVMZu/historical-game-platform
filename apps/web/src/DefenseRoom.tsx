@@ -8,7 +8,6 @@ import {
   Check,
   Clipboard,
   DoorOpen,
-  Eye,
   GraduationCap,
   Lock,
   Maximize,
@@ -171,7 +170,7 @@ function Portal({ session }: { session: ClassroomSession }) {
       custom = String(data.get('custom') || '')
         .toUpperCase()
         .trim(),
-      watch = me.role === 'spectator' || data.has('watch')
+      watch = me.role === 'spectator' || (!session.gateway && params.get('watch') === '1')
     if (!create && code === 'VNR202' && !session.gateway) {
       navigate('/rooms?code=VNR202' + (watch ? '&watch=1' : ''))
       return
@@ -434,18 +433,6 @@ function Portal({ session }: { session: ClassroomSession }) {
                     <label>
                       Mật khẩu phòng
                       <input type="password" name="phrase" maxLength={64} required autoComplete="off" />
-                    </label>
-                  )}
-                  {!session.gateway && (
-                    <label className="class-check">
-                      <input
-                        type="checkbox"
-                        name="watch"
-                        defaultChecked={me.role === 'spectator' || params.has('watch')}
-                        disabled={me.role === 'spectator'}
-                      />
-                      <Eye size={17} />
-                      Chỉ xem và trình chiếu
                     </label>
                   )}
                 </>
@@ -993,7 +980,7 @@ function Board({ session, id }: { session: ClassroomSession; id: string }) {
           <div className="class-columns">
             <section className="class-card class-controls">
               {lobby ? (
-                <Invite room={r} host={owner} lan={!!session.gateway} duration={schedule.duration}>
+                <Invite room={r} lan={!!session.gateway} duration={schedule.duration}>
                   <div className="class-actions">{controls}</div>
                   {owner && (!players.length || ready !== players.length) && (
                     <p className="class-hint">
@@ -1167,13 +1154,11 @@ function Board({ session, id }: { session: ClassroomSession; id: string }) {
 function Invite({
   children,
   room,
-  host,
   lan,
   duration,
 }: {
   children: React.ReactNode
   room: Classroom
-  host: boolean
   lan: boolean
   duration: number
 }) {
@@ -1227,11 +1212,6 @@ function Invite({
             <Clipboard />
             {copied ? 'Đã sao chép' : 'Sao chép liên kết'}
           </button>
-          {!room.pacing && host && room.settings.allowSpectators && (
-            <p className="class-hint">
-              Để chiếu trên máy này, mở liên kết ở cửa sổ riêng tư và chọn “Chỉ xem và trình chiếu”.
-            </p>
-          )}
         </>
       )}
       {room.pacing && <Estimate p={room.pacing} linked={!!room.linked} />}
