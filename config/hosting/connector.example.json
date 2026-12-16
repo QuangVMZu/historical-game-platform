@@ -1,0 +1,27 @@
+{
+  "format": "an-binh-connector-2.3",
+  "enabled": false,
+  "hostname": "MISSING_EXTERNAL",
+  "identity": "MISSING_EXTERNAL",
+  "credentialFile": "MISSING_EXTERNAL",
+  "upstream": "http://127.0.0.1:12773",
+  "allow": [
+    {
+      "methods": ["GET", "POST", "PATCH"],
+      "pattern": "^/api/v1/[A-Za-z0-9/_-]+$"
+    },
+    {
+      "methods": ["POST"],
+      "pattern": "^/student/(session|command|sync)$"
+    }
+  ],
+  "denyStatus": 404,
+  "dropHeaders": [
+    "Forwarded",
+    "X-Forwarded-For",
+    "X-Forwarded-Proto",
+    "X-Forwarded-Host",
+    "Authorization"
+  ],
+  "cache": "no-store"
+}

@@ -1,0 +1,140 @@
+{
+  "version": 2,
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "V23_PROFILE={{PROFILE}} V23_BROWSER_ORIGIN={{BROWSER_ORIGIN}} V23_MANAGED_PROJECT={{MANAGED_PROJECT}} pnpm exec vite build apps/web --mode managed-offline",
+  "outputDirectory": "apps/web/dist",
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; object-src 'none'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "{{API_ORIGIN}}/api/v1/:path*"
+    },
+    {
+      "source": "/student/session",
+      "destination": "{{API_ORIGIN}}/student/session"
+    },
+    {
+      "source": "/student/command",
+      "destination": "{{API_ORIGIN}}/student/command"
+    },
+    {
+      "source": "/student/sync",
+      "destination": "{{API_ORIGIN}}/student/sync"
+    },
+    {
+      "source": "/staff",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/classroom/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/register",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/guest",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/profile",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/help",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/legacy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/campaigns/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/play/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/defense/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tutorial",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/practice",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rooms/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/room/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/join/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/spectate/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/host/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/results/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/achievements",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/leaderboard",
+      "destination": "/index.html"
+    }
+  ]
+}

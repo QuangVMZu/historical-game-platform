@@ -1,0 +1,314 @@
+.de-desk,
+.de-modal {
+  --de-ink: #193c31;
+  --de-sand: #c1a06a;
+  --de-bg: #fff9ed;
+  color: var(--de-ink);
+  line-height: 1.55;
+  text-align: left;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.de-desk {
+  width: min(100%, 1420px);
+  margin: auto;
+  background: #f4ebd7;
+  border-radius: 14px;
+  padding: clamp(14px, 2vw, 32px);
+}
+.de-desk h1,
+.de-desk h2,
+.de-modal h2 {
+  font:
+    700 clamp(1.15rem, 1.7vw, 1.5rem)/1.35 'Noto Serif',
+    Georgia,
+    serif;
+  color: var(--de-ink);
+  margin: 0;
+}
+.de-desk h1 {
+  font-size: clamp(1.65rem, 2.4vw, 2.25rem);
+}
+.de-desk a,
+.de-desk button,
+.de-modal form button {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid #ad9a77;
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.93rem;
+  color: var(--de-ink);
+  background: var(--de-bg);
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.48;
+}
+.de-desk button small {
+  display: block;
+  font-weight: 500;
+}
+.de-desk a {
+  border: none;
+  padding-inline: 0;
+  background: transparent;
+  text-decoration: underline;
+}
+.de-desk :is(button[aria-pressed='true'], button.de-submit),
+.de-modal form button.de-submit {
+  color: white;
+  background: #16463b;
+  border-color: #16463b;
+}
+.de-desk button:disabled,
+.de-modal form button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.de-desk button:enabled:hover,
+.de-modal form button:enabled:hover {
+  box-shadow: inset 0 0 0 2px #b8812f;
+}
+.de-desk :focus-visible,
+.de-modal form :focus-visible {
+  outline: 3px solid #217788;
+  outline-offset: 1px;
+}
+.de-desk svg,
+.de-modal form svg {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  flex-shrink: 0;
+}
+.de-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-block: 0.7rem;
+}
+.de-bar > h1,
+.de-bar > h2 {
+  margin-right: auto;
+}
+.de-desk label,
+.de-modal form label {
+  display: grid;
+  flex: 1;
+  gap: 0.3rem;
+  min-width: min(100%, 12rem);
+  font-size: 0.93rem;
+  font-weight: 600;
+}
+.de-desk :is(input, select, textarea),
+.de-modal form :is(input, select, textarea) {
+  color: var(--de-ink);
+  font: inherit;
+  font-weight: 400;
+  padding: 0.58rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #a99779;
+  min-height: 44px;
+  background: white;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.de-desk .de-bar > :is(input, select) {
+  width: auto;
+  flex: 1;
+  min-width: min(100%, 11rem);
+}
+.de-desk p {
+  padding-block: 0.35rem;
+}
+.de-desk summary {
+  cursor: pointer;
+  color: #724113;
+  font-weight: 700;
+  padding: 0.7rem 0;
+}
+.de-desk [role='alert'],
+.de-modal form [role='alert'] {
+  color: #922817;
+  padding: 0.5rem;
+  background: #ffe7ce;
+}
+.de-work,
+.de-main,
+.de-modal form fieldset,
+.de-desk aside {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+  align-content: start;
+}
+.de-work {
+  grid-template-columns: minmax(13rem, 20%) minmax(0, 1fr);
+}
+.de-desk aside {
+  align-self: start;
+  background: #e9dcc0;
+  border-radius: 12px;
+  padding: 0.8rem;
+  max-height: 78dvh;
+  overflow-y: auto;
+  gap: 0.65rem;
+}
+.de-desk aside button {
+  text-align: left;
+  justify-content: start;
+}
+.de-main > section {
+  padding: 0.8rem clamp(0.6rem, 1.25vw, 1.4rem);
+  background: var(--de-bg);
+  border-radius: 12px;
+  border: 1px solid #d1c1a4;
+  min-width: 0;
+}
+.de-grid {
+  display: grid;
+  grid-template-columns: auto repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  align-items: stretch;
+}
+.de-row {
+  display: contents;
+}
+.de-grid b {
+  align-self: center;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.de-grid button {
+  display: block;
+  text-align: left;
+  font-weight: 500;
+  padding: 0.65rem 0.8rem;
+  background: #fffcf5;
+}
+.de-grid button small {
+  color: #835421;
+  margin-bottom: 0.3rem;
+}
+.de-grid button[data-empty='true'] {
+  border: 2px dashed #a9612c;
+  color: #953112;
+  background: #ffe3c4;
+}
+.de-grid button[data-diff='true'] {
+  box-shadow: inset 0 0 0 3px #866438;
+}
+.de-grid button[data-origin='true'] {
+  background: #d6edce;
+  border-color: #227047;
+}
+.de-desk input[type='file']::file-selector-button {
+  margin-right: 0.4rem;
+  color: #124337;
+  font-weight: 700;
+  cursor: pointer;
+}
+.de-modal {
+  border: 2px solid var(--de-sand);
+  border-radius: 14px;
+  background: var(--de-bg);
+  width: min(94vw, 750px);
+  max-height: 92dvh;
+  padding: 1rem clamp(1rem, 3vw, 2rem);
+  margin: auto;
+  overscroll-behavior: contain;
+}
+.de-modal::backdrop {
+  background: #081f1cd1;
+}
+.de-modal form input:is([type='radio'], [type='checkbox']) {
+  width: 24px;
+  accent-color: var(--de-ink);
+  cursor: pointer;
+}
+.de-modal form textarea {
+  height: 5.2rem;
+  resize: vertical;
+}
+.de-modal .de-answer,
+.de-modal .de-answer label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.de-modal .de-answer label {
+  min-width: auto;
+  flex: none;
+}
+.de-modal form .de-bar:last-child {
+  background: var(--de-bg);
+  padding-block: 0.7rem;
+  margin-bottom: 0;
+  justify-content: end;
+}
+.de-pair {
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.de-list {
+  display: grid;
+  gap: 0.45rem;
+}
+.de-list button {
+  display: grid;
+  background: #fffcf5;
+  grid-template-columns: 4.3rem minmax(0, 1fr) minmax(11rem, 30%);
+  text-align: left;
+  font-weight: 500;
+}
+.de-list button small,
+.de-list button strong {
+  color: #734619;
+}
+.de-list button small {
+  margin-top: 0.3rem;
+}
+.de-modal .de-answer textarea {
+  height: 6rem;
+  line-height: 1.45;
+}
+@media (max-width: 950px) {
+  .de-work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .de-desk aside {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    max-height: 14rem;
+  }
+  .de-desk aside select {
+    width: auto;
+  }
+}
+@media (max-width: 690px) {
+  .de-pair,
+  .de-list button {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .de-desk {
+    padding: 0.75rem;
+  }
+  .de-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .de-grid > span,
+  .de-grid > b {
+    display: none;
+  }
+  .de-grid b {
+    margin-top: 0.7rem;
+    text-align: left;
+  }
+}

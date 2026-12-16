@@ -1,0 +1,380 @@
+.desk {
+  min-height: 100svh;
+  background:
+    linear-gradient(115deg, #0a2119ef, #153226aa),
+    url(/truong-son-medium.webp) center/cover fixed;
+  padding: clamp(18px, 4vw, 62px) 4%;
+}
+.deskwrap {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  max-width: 1480px;
+  margin: auto;
+  align-items: start;
+  gap: 28px;
+}
+.desk aside {
+  display: grid;
+  gap: 5px;
+  position: sticky;
+  top: 20px;
+}
+.desk aside a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 10px 13px;
+  border-radius: 6px;
+  color: #fff5df;
+}
+.desk aside a:hover,
+.desk aside a.active {
+  background: #e9ce951a;
+  color: #ffdc90;
+  box-shadow: inset 3px 0 #edbc67;
+}
+.desk aside .deskbrand {
+  font: 900 25px var(--serif);
+  text-transform: uppercase;
+  color: #ffdfa6;
+  letter-spacing: 2px;
+}
+.desk aside p,
+.eyeline {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+.desk aside p {
+  color: #e8c789;
+  padding: 8px 15px 20px;
+}
+.desk main {
+  display: block;
+  background: #f5ecd9;
+  color: #203328;
+  box-shadow:
+    0 22px 60px #010b0777,
+    inset 0 0 0 6px #f9f2e0,
+    inset 0 0 0 7px #b19562;
+  border-radius: 7px;
+  min-width: 0;
+  padding: clamp(24px, 3vw, 48px);
+  overflow-wrap: anywhere;
+}
+.desk main > * + *,
+.deskbody > * + *,
+.paperreport > * + *,
+.manuscript > * + *,
+.importbox > * + * {
+  margin-top: 18px;
+}
+.desk h1,
+.desk h2,
+.desk h3,
+.desk caption {
+  font: 900 clamp(25px, 3vw, 38px)/1.33 var(--serif);
+}
+.desk h2,
+.desk caption {
+  font-size: 22px;
+  text-align: left;
+}
+.desk h3,
+.desk .record h2 {
+  font-size: 17px;
+  font-weight: 700;
+}
+.eyeline,
+.desk small {
+  color: #724326;
+}
+.desk main small {
+  display: block;
+  font-size: 14px;
+}
+.desk .toolbar,
+.deskbuttons,
+.deskheadline,
+.record,
+.counts {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.deskheadline,
+.record {
+  justify-content: space-between;
+}
+.deskbuttons > * {
+  max-width: 100%;
+}
+.desk main button,
+.desk main a {
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  gap: 8px;
+  background: #304b38;
+  color: #fff9e8;
+  border-radius: 5px;
+  padding: 9px 16px;
+  text-decoration: none;
+}
+.desk main .primary {
+  background: #922f25;
+}
+.desk main a:hover,
+.desk main button:hover {
+  background: #142b20;
+}
+.desk main button:disabled {
+  opacity: 0.62;
+  cursor: not-allowed;
+}
+.desk input,
+.desk select,
+.desk textarea {
+  display: block;
+  color: #16251c;
+  min-height: 46px;
+  width: 100%;
+  padding: 9px;
+  background: #fffcf3;
+  border: 1px solid #947c56;
+  border-radius: 5px;
+  max-width: 100%;
+  font-weight: 400;
+  min-width: 0;
+}
+.desk .toolbar input {
+  flex: 1 1 180px;
+}
+.desk .toolbar select,
+.deskbuttons select {
+  width: auto;
+}
+.desk .toolbar {
+  border-block: 1px solid #c1ae86;
+  padding: 18px 0;
+}
+.desk .counts {
+  background: #e6d8b9;
+  justify-content: space-evenly;
+  padding: 16px;
+  border-radius: 5px;
+}
+.desk .counts strong {
+  font-size: 24px;
+  font-family: var(--serif);
+  color: #7e241d;
+  margin-right: 6px;
+}
+.desk .record {
+  border-bottom: 1px solid #bdac89;
+  padding: 8px 0 18px;
+}
+.desk .record > div:first-child {
+  flex: 1 1 52%;
+  min-width: 0;
+}
+.desk .empty {
+  padding: 22px 0;
+  text-align: center;
+}
+.desk .deskbody {
+  min-inline-size: 0;
+}
+.desk .scrolltable {
+  max-width: 100%;
+  overflow: auto;
+}
+.desk table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+.desk caption {
+  padding-block: 12px;
+}
+.desk td,
+.desk th {
+  padding: 12px 10px;
+  border-bottom: 1px solid #b49b6b;
+  white-space: nowrap;
+}
+.desk thead {
+  background: #294433;
+  color: #fff9e8;
+}
+.desk tr:nth-child(even) {
+  background: #5946210b;
+}
+.desk .manuscript,
+.desk .editgrid,
+.desk .importbox {
+  background: #e9deca;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #b9a77f;
+}
+.desk .manuscript .editgrid,
+.desk .manuscript .importbox {
+  padding: 0;
+  border: 0;
+}
+.desk .editgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  align-items: end;
+  gap: 16px;
+}
+.desk label {
+  font-weight: 600;
+  font-size: 15px;
+  min-width: 0;
+}
+.desk summary {
+  cursor: pointer;
+  min-height: 44px;
+  font-weight: 600;
+  padding: 10px 0;
+}
+.desk .revision {
+  background: #fffbef;
+  padding: 18px;
+  border-left: 4px solid #ac8149;
+  white-space: pre-wrap;
+}
+.desk img {
+  max-width: min(100%, 440px);
+  max-height: 260px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+.desk .revision > * + * {
+  margin-top: 10px;
+}
+.desk .revision a,
+.desk details a {
+  background: none;
+  color: #7b2e24;
+  display: block;
+  padding: 8px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.desk .revision a:hover,
+.desk details a:hover {
+  color: #fffbef;
+}
+.desk [role='alert'] {
+  background: #832624;
+  color: #fff5de;
+  padding: 14px;
+}
+.desk [role='status'] {
+  color: #254a35;
+  font-weight: bold;
+}
+.desk del {
+  color: #893023;
+}
+@media (max-width: 920px) {
+  .desk {
+    padding: 10px;
+  }
+  .deskwrap {
+    display: block;
+  }
+  .desk aside {
+    position: static;
+    display: flex;
+    overflow: auto;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+  }
+  .desk aside p {
+    display: none;
+  }
+  .desk aside a {
+    flex-shrink: 0;
+  }
+  .desk main {
+    padding: 22px;
+  }
+  .desk .manuscript,
+  .desk .editgrid,
+  .desk .revision {
+    padding: 12px;
+  }
+  .desk .record > div:first-child {
+    flex-basis: 100%;
+  }
+}
+@media print {
+  @page {
+    margin: 12mm;
+    size: A4 landscape;
+  }
+  .desk,
+  .deskwrap,
+  .desk main,
+  .desk .counts {
+    background: white;
+    color: black;
+    display: block;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+  .desk aside,
+  .desk .deskbuttons,
+  .desk .toolbar,
+  .desk main:has(.paperreport) .deskheadline,
+  .desk [role='status'] {
+    display: none;
+  }
+  .desk .scrolltable {
+    overflow: visible;
+  }
+  .desk table {
+    font-size: 10pt;
+  }
+  .desk tr {
+    break-inside: avoid;
+  }
+  .desk thead {
+    color: black;
+    background: white;
+  }
+  .desk td,
+  .desk th {
+    white-space: normal;
+    padding: 6px;
+  }
+}
+
+.desk .eyeline {
+  text-transform: none;
+}
+@media (max-width: 720px) {
+  .desk .scrolltable {
+    border-right: 3px double #84633c;
+  }
+  .desk .paperreport .scrolltable:before {
+    display: block;
+    content: 'Cuộn ngang để xem đủ cột →';
+    font-size: 13px;
+    color: #69472a;
+    margin-bottom: 6px;
+  }
+}

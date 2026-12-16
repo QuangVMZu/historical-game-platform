@@ -1,0 +1,8 @@
+{
+  "name": "@ht/game-engine",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "phaser": "3.90.0"
+  }
+}

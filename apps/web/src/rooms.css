@@ -1,0 +1,268 @@
+.roomback,
+.roomview {
+  min-height: 100svh;
+  background:
+    linear-gradient(#0a2419ad, #0b211ced),
+    url(/truong-son-medium.webp) center/cover fixed;
+}
+.roomback {
+  align-items: center;
+}
+.roomback label,
+.lobbygrid label {
+  display: block;
+}
+.roomback input,
+.lobbygrid input {
+  vertical-align: middle;
+}
+.roomback input:not([type='checkbox']),
+.lobbygrid input:not([type='checkbox']),
+.roomback select,
+.lobbygrid select {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #816d47;
+  background: #fff9ed;
+  padding: 6px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+.roomback details,
+.roomview details {
+  margin-top: 12px;
+}
+.roomback summary,
+.roomview summary {
+  min-height: 44px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px;
+}
+.roomline,
+.joinbox,
+.roster li,
+.actionsroom {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.roomline {
+  padding: 12px clamp(14px, 4vw, 64px);
+  background: #122f23;
+  color: #ffe4aa;
+  border-bottom: 1px solid #8d8055;
+  justify-content: space-between;
+  font-size: 15px;
+}
+.roomline a,
+.joinbox a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.roomview [role='alert'] {
+  padding: 16px;
+  color: #fff0d3;
+  background: #841f1f;
+}
+.lobbygrid {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) minmax(340px, 650px);
+  gap: 28px;
+  align-items: start;
+  margin: auto;
+  justify-content: center;
+  padding: 52px 5%;
+}
+.lobbygrid .panel {
+  padding: 26px;
+}
+.joinbox {
+  border-block: 1px solid #b4a17a;
+  padding-block: 20px;
+  margin-block: 14px;
+  overflow-wrap: anywhere;
+}
+.joinbox div {
+  min-width: 130px;
+  flex: 1;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+.joinbox strong {
+  font: 900 clamp(25px, 3vw, 32px) var(--serif);
+  color: #82261f;
+  letter-spacing: 2px;
+}
+.actionsroom {
+  gap: 8px;
+  flex-direction: column;
+  align-items: stretch;
+}
+.actionsroom button,
+.roster button {
+  min-height: 44px;
+  border: 1px solid #86734b;
+  border-radius: 5px;
+  font-weight: 600;
+  padding: 8px;
+}
+.actionsroom button:disabled {
+  background: #5c5648;
+  color: white;
+  box-shadow: none;
+}
+.roster {
+  padding: 26px;
+  background: #142e24ed;
+  border: 1px solid #89794b;
+  border-radius: 8px;
+  color: #fff5da;
+}
+.roster h2,
+.lobbygrid h2 {
+  font: 900 clamp(21px, 2.5vw, 29px) var(--serif);
+}
+.roster p,
+.roster small {
+  color: #d9d7bb;
+  margin: 8px 0;
+}
+.roster li {
+  padding: 9px 0;
+  border-top: 1px solid #768368;
+}
+.roster li.own {
+  background: #204534;
+}
+.roster li div {
+  flex: 1;
+  min-width: 90px;
+  overflow-wrap: anywhere;
+}
+.roster small {
+  display: block;
+  font-size: 13px;
+}
+.roster b,
+.roster li > span {
+  color: #ffdc86;
+  font-size: 20px;
+}
+.liveboard {
+  max-width: 760px;
+  margin-inline: auto;
+  padding-inline: 15px;
+}
+.roomview .liveboard {
+  margin-top: 0;
+}
+@media (max-width: 830px) {
+  .lobbygrid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 18px 12px;
+    gap: 18px;
+  }
+  .lobbygrid .panel {
+    max-width: none;
+  }
+  .roomline {
+    gap: 8px;
+    font-size: 14px;
+    padding-inline: 14px;
+  }
+  .roster {
+    padding: 14px;
+  }
+  .roomback {
+    padding: 18px 12px;
+  }
+}
+@media (max-width: 540px) {
+  header nav {
+    gap: 9px;
+  }
+  header .brand span {
+    display: none;
+  }
+  header .account {
+    padding: 6px 8px;
+  }
+}
+
+.lobbygrid .actionsroom button:not(.cta):enabled {
+  background: #374c38;
+  color: #fff8e4;
+}
+.lobbygrid .actionsroom button:not(.cta):enabled:hover {
+  background: #243324;
+}
+.lobbygrid h1,
+.roster strong {
+  overflow-wrap: anywhere;
+}
+.lobbygrid fieldset {
+  min-width: 0;
+}
+
+@media (min-width: 1100px) {
+  .projecting .lobbygrid {
+    max-width: 1900px;
+    grid-template-columns: minmax(320px, 1fr) minmax(560px, 2.4fr);
+    gap: 3vw;
+  }
+  .projecting .roster {
+    padding: clamp(30px, 3vw, 60px);
+  }
+  .projecting .roster h2 {
+    font-size: clamp(28px, 2.4vw, 50px);
+  }
+  .projecting .roster li {
+    padding: 1.2em 0;
+    font-size: clamp(22px, 1.7vw, 38px);
+    gap: 2vw;
+  }
+  .projecting .roster b,
+  .projecting .roster li > span {
+    font-size: 1.4em;
+  }
+  .projecting .roster small,
+  .projecting .roomline,
+  .projecting .roster p {
+    font-size: clamp(17px, 1.22vw, 26px);
+  }
+}
+.roomline button {
+  padding: 5px 10px;
+  border: 1px solid;
+  border-radius: 4px;
+}
+
+.teamline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  justify-content: space-between;
+  margin-block: 10px;
+  padding: 14px 18px;
+  border: 1px solid #c4a46a99;
+  background: #172f28;
+  color: #f6e5c6;
+  border-radius: 6px;
+}
+.teamline b {
+  font-variant-numeric: tabular-nums;
+  color: #ffdc86;
+}
+.teamline small {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+.roster li div button {
+  font-size: 0.86rem;
+  padding: 7px 13px;
+  margin-top: 6px;
+}

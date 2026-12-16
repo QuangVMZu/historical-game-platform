@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "include": [
+    "../../apps/functions/src/defense-room.ts",
+    "../../apps/functions/src/classroom23.ts",
+    "../../apps/web/src/DefenseRoom.tsx",
+    "../../apps/web/src/*.d.ts",
+    "../../tests/presentation24*.ts"
+  ]
+}

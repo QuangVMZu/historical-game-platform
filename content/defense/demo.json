@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "solo-01",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Đường Trường Sơn còn được biết đến với tên gọi nào?",
+    "options": [
+      "Đường Hồ Chí Minh",
+      "Đường thiên lý",
+      "Đường số Bốn",
+      "Đường xuyên Á"
+    ],
+    "correct": 0,
+    "explanation": "Tên của Chủ tịch Hồ Chí Minh gắn với con đường nối hai miền qua dãy Trường Sơn.",
+    "source": "VN01"
+  },
+  {
+    "id": "solo-02",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Đơn vị nào nhận nhiệm vụ mở đường Trường Sơn vào tháng 5 năm 1959?",
+    "options": [
+      "Đoàn 759",
+      "Đoàn 559",
+      "Đoàn 125",
+      "Đoàn 301"
+    ],
+    "correct": 1,
+    "explanation": "Đoàn 559 phụ trách tuyến đường bộ. Đoàn 759 ra đời sau đó và gắn với đường biển.",
+    "source": "VN01"
+  },
+  {
+    "id": "solo-03",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Ngày truyền thống của Bộ đội Trường Sơn trùng với dịp kỷ niệm nào năm 1959?",
+    "options": [
+      "Sinh nhật lần thứ 69 của Bác Hồ",
+      "Quốc khánh lần thứ 14",
+      "Kỷ niệm 5 năm giải phóng Thủ đô",
+      "Kỷ niệm 5 năm chiến thắng Điện Biên Phủ"
+    ],
+    "correct": 0,
+    "explanation": "Ngày giao nhiệm vụ là 19/5/1959, đúng dịp Chủ tịch Hồ Chí Minh tròn 69 tuổi.",
+    "source": "VN01"
+  },
+  {
+    "id": "solo-04",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Ngoài tuyến Trường Sơn trên bộ, tuyến đường nào khác cũng mang tên Chủ tịch Hồ Chí Minh?",
+    "options": [
+      "Đường Hồ Chí Minh trên không",
+      "Đường Hồ Chí Minh trên biển",
+      "Đường sắt Hồ Chí Minh",
+      "Đường Hồ Chí Minh trên sông Đà"
+    ],
+    "correct": 1,
+    "explanation": "Tên gọi thứ hai thường gắn với những chuyến tàu từ Bắc vào Nam.",
+    "source": "VN08"
+  },
+  {
+    "id": "solo-05",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Chuyến tàu gỗ đầu tiên của Đoàn 759 từ Hải Phòng tháng 10/1962 cập bến ở tỉnh nào của cực Nam?",
+    "options": [
+      "Cà Mau",
+      "Trà Vinh",
+      "Bến Tre",
+      "Kiên Giang"
+    ],
+    "correct": 0,
+    "explanation": "Bến Vàm Lũng ở Cà Mau đón tàu ngày 16/10.",
+    "source": "VN08"
+  },
+  {
+    "id": "solo-06",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Sự kiện nào đánh dấu ngày mở Đường Hồ Chí Minh trên biển năm 1961?",
+    "options": [
+      "Đổi tên thành Đoàn 125",
+      "Thành lập Đoàn 759",
+      "Chuyến tàu gỗ đến Vàm Lũng",
+      "Chuyến tàu sắt đến Trà Vinh"
+    ],
+    "correct": 1,
+    "explanation": "Ngày 23/10/1961 là ngày thành lập đoàn vận tải thủy. Các chuyến tàu kể trên diễn ra sau đó.",
+    "source": "VN08"
+  },
+  {
+    "id": "solo-07",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Phong trào “Ba sẵn sàng” gắn với lực lượng nào ở Hà Nội?",
+    "options": [
+      "Thanh niên",
+      "Nhà giáo cao tuổi",
+      "Hội phụ lão",
+      "Giới doanh nhân"
+    ],
+    "correct": 0,
+    "explanation": "Đoàn Thanh niên Thủ đô phát động phong trào trong tháng 8/1964.",
+    "source": "VN09"
+  },
+  {
+    "id": "solo-08",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Địa điểm văn hóa nào ở Hà Nội gắn với lễ phát động “Ba sẵn sàng” ngày 9/8/1964?",
+    "options": [
+      "Quảng trường Nhà hát Lớn",
+      "Văn Miếu",
+      "Di tích Cổ Loa",
+      "Chùa Một Cột"
+    ],
+    "correct": 0,
+    "explanation": "Thanh niên tập trung ở quảng trường phía trước nhà hát và khu vực Ngân hàng Trung ương.",
+    "source": "VN09"
+  },
+  {
+    "id": "solo-09",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "Sự kiện nào xảy ra trước khi Trung ương Đoàn kêu gọi hưởng ứng “Ba sẵn sàng” trên cả nước?",
+    "options": [
+      "Ký Hiệp định Paris",
+      "Cuộc Tổng tiến công Mậu Thân",
+      "Đại hội Ba đảm đang cuối năm 1965",
+      "Thành đoàn Hà Nội họp về phong trào"
+    ],
+    "correct": 3,
+    "explanation": "Hà Nội họp đêm 7/8/1964. Lời kêu gọi trên cả nước đến vào tháng 3/1965.",
+    "source": "VN09"
+  },
+  {
+    "id": "solo-10",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Phong trào nào tôn vinh phụ nữ vừa tham gia sản xuất vừa chăm lo gia đình trong chiến tranh?",
+    "options": [
+      "Ba đảm đang",
+      "Năm xung phong",
+      "Ba sẵn sàng",
+      "Bình dân học vụ"
+    ],
+    "correct": 0,
+    "explanation": "Phong trào ghi nhận đóng góp của phụ nữ tại nơi làm việc và trong gia đình.",
+    "source": "VN10"
+  },
+  {
+    "id": "solo-11",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Hội phụ nữ huyện nào khởi xướng sáng kiến dẫn tới phong trào “Ba đảm đang”?",
+    "options": [
+      "Gia Lâm",
+      "Đông Anh",
+      "Thanh Trì",
+      "Đan Phượng"
+    ],
+    "correct": 3,
+    "explanation": "Từ sáng kiến ở Đan Phượng, Hội Liên hiệp Phụ nữ Việt Nam phát động phong trào rộng rãi.",
+    "source": "VN10"
+  },
+  {
+    "id": "solo-12",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Trước khi được Bác Hồ gợi ý đổi tên, phong trào “Ba đảm đang” mang tên gì?",
+    "options": [
+      "Ba đảm nhiệm",
+      "Ba xung kích",
+      "Ba việc tốt",
+      "Ba quyết tâm"
+    ],
+    "correct": 0,
+    "explanation": "Tên “Ba đảm nhiệm” xuất hiện trong chỉ thị tháng 3/1965.",
+    "source": "VN10"
+  },
+  {
+    "id": "solo-13",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Địa danh Truông Bồn gắn với tuổi trẻ xung phong ở tỉnh nào?",
+    "options": [
+      "Quảng Ninh",
+      "Lạng Sơn",
+      "Lâm Đồng",
+      "Nghệ An"
+    ],
+    "correct": 3,
+    "explanation": "Truông Bồn thuộc vùng Đô Lương, Nghệ An.",
+    "source": "VN25"
+  },
+  {
+    "id": "solo-14",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Nhà thơ nào từng học Đại học Sư phạm Hà Nội rồi có hơn mười năm gắn bó với tuyến Trường Sơn?",
+    "options": [
+      "Phạm Tiến Duật",
+      "Vũ Cao",
+      "Chính Hữu",
+      "Nguyễn Bính"
+    ],
+    "correct": 0,
+    "explanation": "Trải nghiệm trên đường Trường Sơn để lại dấu ấn sâu đậm trong thơ Phạm Tiến Duật.",
+    "source": "VN24"
+  },
+  {
+    "id": "solo-15",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Bộ ảnh chân dung 13 thanh niên xung phong của Tiểu đội 2 ở Truông Bồn tưởng niệm ngày nào?",
+    "options": [
+      "19/5/1959",
+      "23/10/1961",
+      "31/10/1968",
+      "21/6/1965"
+    ],
+    "correct": 2,
+    "explanation": "Mười ba thành viên Tiểu đội 2 đã hy sinh tại Truông Bồn vào ngày cuối tháng 10/1968.",
+    "source": "VN25"
+  },
+  {
+    "id": "solo-16",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Cuộc đàm phán về hòa bình ở Việt Nam từ năm 1968 đến 1973 diễn ra tại thủ đô nào?",
+    "options": [
+      "Luân Đôn",
+      "Bắc Kinh",
+      "Tokyo",
+      "Paris"
+    ],
+    "correct": 3,
+    "explanation": "Hội nghị diễn ra tại thủ đô của nước Pháp.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-17",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Phiên họp toàn thể đầu tiên vào ngày 25/1/1969 ở Paris có bao nhiêu bên tham dự?",
+    "options": [
+      "Hai bên",
+      "Ba bên",
+      "Bốn bên",
+      "Năm bên"
+    ],
+    "correct": 2,
+    "explanation": "Từ cuộc gặp hai bên năm 1968, hội nghị mở rộng với bốn đoàn đại biểu.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-18",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Từ tháng 6/1969, ai dẫn đầu đoàn đàm phán của Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam?",
+    "options": [
+      "Lê Đức Thọ",
+      "Xuân Thủy",
+      "Huỳnh Tấn Phát",
+      "Nguyễn Thị Bình"
+    ],
+    "correct": 3,
+    "explanation": "Bà Nguyễn Thị Bình đảm nhiệm cương vị Bộ trưởng Ngoại giao và trưởng đoàn.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-19",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Cơ quan nào của cách mạng miền Nam ra đời sau Đại hội đại biểu quốc dân tháng 6/1969?",
+    "options": [
+      "Quốc hội khóa I",
+      "Ủy ban Dân tộc giải phóng Việt Nam",
+      "Chính phủ Cách mạng lâm thời",
+      "Hội đồng Bộ trưởng năm 1981"
+    ],
+    "correct": 2,
+    "explanation": "Đại hội bầu Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam cùng một hội đồng cố vấn.",
+    "source": "VN07"
+  },
+  {
+    "id": "solo-20",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Kiến trúc sư Huỳnh Tấn Phát đảm nhiệm cương vị nào ngay sau Đại hội tháng 6/1969?",
+    "options": [
+      "Chủ tịch Hội đồng cố vấn",
+      "Bộ trưởng Ngoại giao",
+      "Tổng thư ký Liên Hợp Quốc",
+      "Chủ tịch Chính phủ Cách mạng lâm thời"
+    ],
+    "correct": 3,
+    "explanation": "Ông đứng đầu chính phủ mới được bầu ở miền Nam.",
+    "source": "VN07"
+  },
+  {
+    "id": "solo-21",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Luật sư nào làm Chủ tịch Hội đồng cố vấn của Chính phủ Cách mạng lâm thời năm 1969?",
+    "options": [
+      "Trịnh Đình Thảo",
+      "Phùng Văn Cung",
+      "Nguyễn Hữu Thọ",
+      "Nguyễn Văn Kiết"
+    ],
+    "correct": 2,
+    "explanation": "Nguyễn Hữu Thọ giữ chức chủ tịch. Luật sư Trịnh Đình Thảo là phó chủ tịch.",
+    "source": "VN07"
+  },
+  {
+    "id": "solo-22",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Năm 1972, để bảo vệ người dân, chính quyền Hà Nội tổ chức hoạt động nào cho người già và trẻ em?",
+    "options": [
+      "Tập trung tại các ga tàu",
+      "Chuyển hết về khu công nghiệp",
+      "Sơ tán khỏi nội thành",
+      "Lưu trú dài ngày ở bến cảng"
+    ],
+    "correct": 2,
+    "explanation": "Nhiều gia đình rời nội thành đến những nơi có điều kiện sinh hoạt an toàn hơn.",
+    "source": "VN26"
+  },
+  {
+    "id": "solo-23",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Cây cầu biểu tượng nào của Hà Nội bị hỏng hai nhịp chính vào tháng 5/1972?",
+    "options": [
+      "Trường Tiền",
+      "Long Biên",
+      "Hàm Rồng",
+      "Ninh Kiều"
+    ],
+    "correct": 1,
+    "explanation": "Cầu Long Biên là một trong những công trình giao thông của Thủ đô chịu thiệt hại trong năm ấy.",
+    "source": "VN26"
+  },
+  {
+    "id": "solo-24",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "Nhà báo nào lưu lại khoảnh khắc trên bầu trời Hà Nội đêm 26/12/1972 trong bức ảnh thường được nhắc đến ở Khâm Thiên?",
+    "options": [
+      "Phạm Tiến Duật",
+      "Vũ Cao",
+      "Nguyễn Xuân Át",
+      "Chính Hữu"
+    ],
+    "correct": 2,
+    "explanation": "Trong cuộc phỏng vấn bốn mươi năm sau, Nguyễn Xuân Át kể lại câu chuyện về bức ảnh của mình.",
+    "source": "VN29"
+  },
+  {
+    "id": "solo-25",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Đợt không kích Hà Nội cuối tháng 12/1972 kéo dài bao nhiêu ngày đêm?",
+    "options": [
+      "5",
+      "12",
+      "20",
+      "31"
+    ],
+    "correct": 1,
+    "explanation": "Tư liệu về Thăng Long – Hà Nội tính từ ngày 18 đến hết ngày 29/12.",
+    "source": "VN06"
+  },
+  {
+    "id": "solo-26",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Phố nào ở Hà Nội có đài tưởng niệm những người thiệt mạng trong đêm 26/12/1972?",
+    "options": [
+      "Hàng Gai",
+      "Hàng Bạc",
+      "Khâm Thiên",
+      "Tràng Tiền"
+    ],
+    "correct": 2,
+    "explanation": "Đài tưởng niệm trên phố Khâm Thiên lưu giữ ký ức về những mất mát của người dân.",
+    "source": "VN18"
+  },
+  {
+    "id": "solo-27",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Trong lễ tưởng niệm ở Khâm Thiên tròn 40 năm sau tháng 12/1972, nghi thức nào diễn ra sau phần phát biểu?",
+    "options": [
+      "Đọc tuyên ngôn độc lập",
+      "Mặc niệm và dâng hương",
+      "Bầu đại biểu Quốc hội",
+      "Ký hiệp định hòa bình"
+    ],
+    "correct": 1,
+    "explanation": "Người dân và các đoàn đại biểu dành một phút mặc niệm trước khi dâng hương.",
+    "source": "VN18"
+  },
+  {
+    "id": "solo-28",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Ngày nào đánh dấu lễ ký chính thức Hiệp định Paris về Việt Nam?",
+    "options": [
+      "2/9/1945",
+      "7/5/1954",
+      "27/1/1973",
+      "30/4/1975"
+    ],
+    "correct": 2,
+    "explanation": "Ngày 27/1 là ngày ký chính thức, sau khi các bên hoàn tất thủ tục ký tắt.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-29",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Hiệp định Paris xác định việc thống nhất nước Việt Nam được thực hiện bằng phương pháp nào?",
+    "options": [
+      "Hòa bình",
+      "Phân chia vĩnh viễn",
+      "Ủy trị quốc tế",
+      "Sáp nhập vào nước khác"
+    ],
+    "correct": 0,
+    "explanation": "Hiệp định tôn trọng sự thống nhất và toàn vẹn lãnh thổ Việt Nam.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-30",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Sự kiện nào diễn ra ngay sau ngày ký chính thức Hiệp định Paris?",
+    "options": [
+      "Ký tắt văn bản hiệp định",
+      "Ngừng bắn trên toàn miền Nam",
+      "Phiên họp toàn thể bốn bên đầu tiên",
+      "Khai mạc đàm phán hai bên"
+    ],
+    "correct": 1,
+    "explanation": "Mốc ngừng bắn là 28/1/1973. Ba sự kiện còn lại đều diễn ra trước lễ ký.",
+    "source": "VN05"
+  },
+  {
+    "id": "solo-31",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Sau khi Hiệp định Paris được ký, công việc dân sinh nào cần làm ngay ở miền Bắc?",
+    "options": [
+      "Giải quyết chỗ ở cho người dân thành thị",
+      "Ngừng mọi hoạt động sản xuất",
+      "Đóng cửa các trường học",
+      "Dừng tất cả hoạt động văn hóa"
+    ],
+    "correct": 0,
+    "explanation": "Việc ổn định chỗ ở, sản xuất và sinh hoạt là những ưu tiên sau chiến tranh phá hoại.",
+    "source": "VN14"
+  },
+  {
+    "id": "solo-32",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Ngày 5/2/1973, cảng nào ở miền Bắc lại đón được tàu biển trọng tải lớn?",
+    "options": [
+      "Bến Thủy",
+      "Hải Phòng",
+      "Nhật Lệ",
+      "Cẩm Phả"
+    ],
+    "correct": 1,
+    "explanation": "Hải Phòng đón tàu trước khi một số cảng khác cũng khôi phục hoạt động.",
+    "source": "VN14"
+  },
+  {
+    "id": "solo-33",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Hội nghị ở Angiê tháng 9/1973 công nhận Cộng hòa miền Nam Việt Nam trong tổ chức nào?",
+    "options": [
+      "Phong trào Không liên kết",
+      "Liên minh châu Âu",
+      "ASEAN",
+      "Liên Hợp Quốc"
+    ],
+    "correct": 0,
+    "explanation": "Tại hội nghị cấp cao này, Cộng hòa miền Nam Việt Nam trở thành thành viên chính thức của phong trào.",
+    "source": "VN13"
+  },
+  {
+    "id": "solo-34",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Ban quản lý xây dựng thủy điện Hòa Bình được phê chuẩn năm 1974 gắn với dòng sông nào?",
+    "options": [
+      "Sông Hương",
+      "Sông Đà",
+      "Sông Đồng Nai",
+      "Sông Thu Bồn"
+    ],
+    "correct": 1,
+    "explanation": "Văn bản tháng 12/1974 còn dùng tên gọi ngắn là Ban quản lý xây dựng công trình sông Đà.",
+    "source": "VN14"
+  },
+  {
+    "id": "solo-35",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Trong năm học 1974–1975, bình quân cứ bốn người dân miền Bắc thì có bao nhiêu người đi học?",
+    "options": [
+      "Một người",
+      "Hai người",
+      "Ba người",
+      "Bốn người"
+    ],
+    "correct": 0,
+    "explanation": "Hơn 6,6 triệu người đi học, tương đương khoảng một phần tư dân số miền Bắc.",
+    "source": "VN14"
+  },
+  {
+    "id": "solo-36",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Kế hoạch được bàn vào tháng 10/1974 và tháng 1/1975 dự kiến hoàn thành giải phóng miền Nam trong hai năm nào?",
+    "options": [
+      "1975–1976",
+      "1973–1974",
+      "1974–1975",
+      "1976–1977"
+    ],
+    "correct": 0,
+    "explanation": "Kế hoạch cho hai năm 1975–1976 có phương án hoàn thành sớm ngay trong năm đầu.",
+    "source": "VN13"
+  },
+  {
+    "id": "solo-37",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Buôn Ma Thuột là địa danh tiêu biểu của chiến dịch nào vào tháng 3/1975?",
+    "options": [
+      "Huế – Đà Nẵng",
+      "Hồ Chí Minh",
+      "Điện Biên Phủ",
+      "Tây Nguyên"
+    ],
+    "correct": 3,
+    "explanation": "Bộ sưu tập ảnh chiến dịch Tây Nguyên có hình ảnh thị xã Buôn Ma Thuột vào tháng 3.",
+    "source": "VN12"
+  },
+  {
+    "id": "solo-38",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Ngày 11/3/1975 đánh dấu sự kiện nào ở Tây Nguyên?",
+    "options": [
+      "Buôn Ma Thuột được giải phóng",
+      "Đà Nẵng được giải phóng",
+      "Lễ ký Hiệp định Paris",
+      "Thành lập Hội đồng chi viện miền Nam"
+    ],
+    "correct": 0,
+    "explanation": "Tư liệu Chính phủ xác định ngày 11/3 là mốc giải phóng hoàn toàn thị xã.",
+    "source": "VN13"
+  },
+  {
+    "id": "solo-39",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "Nhóm địa danh nào được Bảo tàng Lịch sử Quốc gia nhắc cùng nhau khi tổng kết giai đoạn 18–24/3/1975 ở Tây Nguyên?",
+    "options": [
+      "Huế, Đà Nẵng, Hội An",
+      "Cà Mau, Bến Tre, Trà Vinh",
+      "Hải Phòng, Hạ Long, Uông Bí",
+      "Kon Tum, Pleiku, Gia Nghĩa"
+    ],
+    "correct": 3,
+    "explanation": "Ba thị xã ở Tây Nguyên được nhắc đến trong tuần cuối của chiến dịch.",
+    "source": "VN12"
+  },
+  {
+    "id": "solo-40",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Trong ảnh tư liệu ngày 26/3/1975, lá cờ ở Huế tung bay bên dòng sông nào?",
+    "options": [
+      "Sông Hương",
+      "Sông Hồng",
+      "Sông Lam",
+      "Sông Cầu"
+    ],
+    "correct": 0,
+    "explanation": "Chú thích ảnh của Bảo tàng Lịch sử Quốc gia xác định địa điểm là bờ sông Hương.",
+    "source": "VN11"
+  },
+  {
+    "id": "solo-41",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Ngày nào gắn với hình ảnh giải phóng Đà Nẵng trong bộ ảnh lịch sử mùa xuân 1975?",
+    "options": [
+      "19/3",
+      "11/3",
+      "30/4",
+      "29/3"
+    ],
+    "correct": 3,
+    "explanation": "Chiến dịch Huế – Đà Nẵng kết thúc vào ngày 29/3/1975.",
+    "source": "VN11"
+  },
+  {
+    "id": "solo-42",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Ai thay mặt Bộ Chính trị gửi điện đồng ý đặt tên Chiến dịch Hồ Chí Minh?",
+    "options": [
+      "Lê Duẩn",
+      "Phạm Văn Đồng",
+      "Tôn Đức Thắng",
+      "Huỳnh Tấn Phát"
+    ],
+    "correct": 0,
+    "explanation": "Ngày 14/4/1975, Bí thư thứ nhất Lê Duẩn gửi bức điện xác nhận tên chiến dịch.",
+    "source": "VN03"
+  },
+  {
+    "id": "solo-43",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Địa điểm nào ở Sài Gòn gắn với hình ảnh lá cờ tung bay trưa 30/4/1975?",
+    "options": [
+      "Chợ Bến Thành",
+      "Nhà thờ Đức Bà",
+      "Dinh Độc Lập",
+      "Bến Nhà Rồng"
+    ],
+    "correct": 2,
+    "explanation": "Hình ảnh trên nóc Dinh Độc Lập trở thành dấu mốc của ngày 30/4.",
+    "source": "VN03"
+  },
+  {
+    "id": "solo-44",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Ai là tổng thống cuối cùng của chính quyền Sài Gòn tuyên bố đầu hàng ngày 30/4/1975?",
+    "options": [
+      "Nguyễn Văn Thiệu",
+      "Trần Văn Hương",
+      "Ngô Đình Diệm",
+      "Dương Văn Minh"
+    ],
+    "correct": 3,
+    "explanation": "Dương Văn Minh chấp nhận đầu hàng vô điều kiện vào ngày chiến dịch kết thúc.",
+    "source": "VN03"
+  },
+  {
+    "id": "solo-45",
+    "pool": "solo",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Tư liệu bảo tàng ghi nhận khoảng cách bao lâu từ lúc vào Dinh Độc Lập lúc 10 giờ 45 đến thời điểm lá cờ tung bay lúc 11 giờ 30?",
+    "options": [
+      "15 phút",
+      "30 phút",
+      "45 phút",
+      "75 phút"
+    ],
+    "correct": 2,
+    "explanation": "Từ 10 giờ 45 đến 11 giờ là 15 phút, thêm nửa giờ nữa là 45 phút.",
+    "source": "VN03"
+  },
+  {
+    "id": "room-01",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Bài thơ nào của Phạm Tiến Duật lấy tên từ hai phía của một dãy núi?",
+    "options": [
+      "Trường Sơn Đông, Trường Sơn Tây",
+      "Núi đôi",
+      "Lửa đèn",
+      "Đồng chí"
+    ],
+    "correct": 0,
+    "explanation": "Bài thơ nhắc tới hai sườn dãy Trường Sơn, nơi tác giả từng sống nhiều năm.",
+    "source": "VN24"
+  },
+  {
+    "id": "room-02",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Ai là người đầu tiên được giao phụ trách Đoàn 559?",
+    "options": [
+      "Nguyễn Thạnh",
+      "Võ Bẩm",
+      "Đồng Sỹ Nguyên",
+      "Đoàn Hồng Phước"
+    ],
+    "correct": 1,
+    "explanation": "Võ Bẩm phụ trách đoàn ngay từ những ngày thành lập năm 1959.",
+    "source": "VN01"
+  },
+  {
+    "id": "room-03",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Tên gọi ban đầu của tổ chức được giao mở đường Trường Sơn là gì?",
+    "options": [
+      "Đoàn công tác quân sự đặc biệt",
+      "Đội Thanh niên xung phong",
+      "Hội đồng chi viện miền Nam",
+      "Đoàn vận tải thủy"
+    ],
+    "correct": 0,
+    "explanation": "Tên gọi này gắn với giai đoạn chuẩn bị tổ chức đoàn vào đầu tháng 5/1959.",
+    "source": "VN01"
+  },
+  {
+    "id": "room-04",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Đoàn 759 gắn với phương thức vận chuyển nào?",
+    "options": [
+      "Đường sắt",
+      "Đường thủy",
+      "Đường bộ",
+      "Đường hàng không"
+    ],
+    "correct": 1,
+    "explanation": "Quyết định năm 1961 lập đoàn vận tải thủy để kết nối hai miền.",
+    "source": "VN08"
+  },
+  {
+    "id": "room-05",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Địa danh nào ở Hải Phòng gắn với nơi xuất phát của chuyến tàu gỗ tháng 10/1962 đi Cà Mau?",
+    "options": [
+      "Đồ Sơn",
+      "Cửa Lò",
+      "Vũng Tàu",
+      "Sầm Sơn"
+    ],
+    "correct": 0,
+    "explanation": "Chuyến đi khởi hành ngày 11/10 từ Đồ Sơn.",
+    "source": "VN08"
+  },
+  {
+    "id": "room-06",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Ai được giao làm đoàn trưởng khi Đoàn 759 vừa thành lập?",
+    "options": [
+      "Lê Văn Một",
+      "Đoàn Hồng Phước",
+      "Bông Văn Dĩa",
+      "Võ Bẩm"
+    ],
+    "correct": 1,
+    "explanation": "Quyết định thành lập năm 1961 nêu tên Đoàn Hồng Phước.",
+    "source": "VN08"
+  },
+  {
+    "id": "room-07",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Những người trẻ tình nguyện tham gia mở đường, giữ giao thông thông suốt thường được gọi là gì?",
+    "options": [
+      "Thanh niên xung phong",
+      "Hội đồng cố vấn",
+      "Đoàn ngoại giao",
+      "Ban vận động bầu cử"
+    ],
+    "correct": 0,
+    "explanation": "Góp sức làm đường là một nhiệm vụ nổi bật của thanh niên xung phong.",
+    "source": "VN23"
+  },
+  {
+    "id": "room-08",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Đội Thanh niên xung phong chống Mỹ cứu nước đầu tiên ra đời vào năm nào?",
+    "options": [
+      "1965",
+      "1954",
+      "1959",
+      "1972"
+    ],
+    "correct": 0,
+    "explanation": "Đội ra đời vào tháng 6/1965, sau đợt phát động tình nguyện đầu năm.",
+    "source": "VN23"
+  },
+  {
+    "id": "room-09",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "Khi “Ba sẵn sàng” lan rộng năm 1965, hai hoạt động thường ngày nào của thanh niên được nhấn mạnh?",
+    "options": [
+      "Du lịch và thể thao",
+      "Triển lãm và biểu diễn",
+      "Dịch thuật và lưu trữ",
+      "Học tập và sản xuất"
+    ],
+    "correct": 3,
+    "explanation": "Lời kêu gọi tháng 3/1965 gắn trách nhiệm của người trẻ với trường học và nơi sản xuất.",
+    "source": "VN09"
+  },
+  {
+    "id": "room-10",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Phong trào thanh niên nào ở miền Nam hưởng ứng khí thế của tuổi trẻ miền Bắc trong thập niên 1960?",
+    "options": [
+      "Năm xung phong",
+      "Ba đảm đang",
+      "Bình dân học vụ",
+      "Đông du"
+    ],
+    "correct": 0,
+    "explanation": "“Năm xung phong” thể hiện tinh thần tình nguyện của thanh niên miền Nam.",
+    "source": "VN09"
+  },
+  {
+    "id": "room-11",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Theo tư liệu về lễ phát động ngày 9/8/1964, khoảng bao nhiêu thanh niên Thủ đô đã hưởng ứng?",
+    "options": [
+      "8 nghìn",
+      "800",
+      "800 nghìn",
+      "80 nghìn"
+    ],
+    "correct": 3,
+    "explanation": "Tư liệu Thành đoàn ghi nhận khoảng tám vạn người tham gia.",
+    "source": "VN09"
+  },
+  {
+    "id": "room-12",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Những người được trao tặng Huy hiệu Bác Hồ tại Đại hội Ba đảm đang lần đầu của phụ nữ Thủ đô được vinh danh khi nào?",
+    "options": [
+      "Tháng 12/1965",
+      "Tháng 3/1964",
+      "Tháng 5/1959",
+      "Tháng 1/1973"
+    ],
+    "correct": 0,
+    "explanation": "Đại hội diễn ra cuối năm 1965, có 21 phụ nữ tiêu biểu được nhận huy hiệu.",
+    "source": "VN10"
+  },
+  {
+    "id": "room-13",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Ngã ba Đồng Lộc, nơi nhiều thanh niên xung phong từng làm việc, nằm ở tỉnh nào?",
+    "options": [
+      "Thái Bình",
+      "Hải Dương",
+      "Quảng Ngãi",
+      "Hà Tĩnh"
+    ],
+    "correct": 3,
+    "explanation": "Thanh niên xung phong, người dân và bộ đội Hà Tĩnh cùng góp sức ở Đồng Lộc.",
+    "source": "VN21"
+  },
+  {
+    "id": "room-14",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Bài hồi ức kỷ niệm 50 năm chiến thắng Đồng Lộc nhắc nhiều tới mùa hè của năm nào?",
+    "options": [
+      "1968",
+      "1960",
+      "1972",
+      "1975"
+    ],
+    "correct": 0,
+    "explanation": "Tác giả nhớ lại những ngày trực tiếp có mặt ở Đồng Lộc vào mùa hè năm Mậu Thân.",
+    "source": "VN21"
+  },
+  {
+    "id": "room-15",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Trong ảnh tư liệu năm 1968 về Tiểu đội 2 tại Truông Bồn, ai là nữ tiểu đội trưởng?",
+    "options": [
+      "Trần Thị Doãn",
+      "Phan Thị Dung",
+      "Trần Thị Thông",
+      "Hoàng Thị Nhung"
+    ],
+    "correct": 2,
+    "explanation": "Trần Thị Thông là tiểu đội trưởng, Trần Thị Doãn là tiểu đội phó.",
+    "source": "VN25"
+  },
+  {
+    "id": "room-16",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Hội nghị Paris về Việt Nam chủ yếu thuộc lĩnh vực nào?",
+    "options": [
+      "Y tế",
+      "Giáo dục",
+      "Thể thao",
+      "Ngoại giao"
+    ],
+    "correct": 3,
+    "explanation": "Các phái đoàn thương lượng để đi đến một văn kiện hòa bình.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-17",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Cuộc đàm phán hai bên mở đầu ngày 13/5/1968 gồm những đại diện nào?",
+    "options": [
+      "Trung Quốc và Pháp",
+      "Liên Xô và Anh",
+      "Việt Nam Dân chủ Cộng hòa và Hoa Kỳ",
+      "Lào và Campuchia"
+    ],
+    "correct": 2,
+    "explanation": "Hai đoàn gặp nhau ở Paris trước khi hội nghị mở rộng.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-18",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Điều nào phân biệt hai phiên họp tháng 1/1969 tại Paris?",
+    "options": [
+      "18/1 ký tắt, 25/1 ký chính thức",
+      "18/1 ngừng bắn, 25/1 ký tắt",
+      "18/1 họp toàn thể, 25/1 chuẩn bị",
+      "18/1 chuẩn bị, 25/1 họp toàn thể"
+    ],
+    "correct": 3,
+    "explanation": "Bốn đoàn bàn khâu chuẩn bị trước phiên họp toàn thể một tuần.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-19",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Làn sóng biểu tình tại nhiều thành phố Mỹ năm 1969 nêu yêu cầu nào về Việt Nam?",
+    "options": [
+      "Mở rộng chiến tranh",
+      "Đình chỉ mọi đàm phán",
+      "Chấm dứt chiến tranh và rút quân",
+      "Ngừng các hoạt động phản chiến"
+    ],
+    "correct": 2,
+    "explanation": "Nhiều người dân Mỹ xuống đường phản đối chiến tranh ở Việt Nam.",
+    "source": "VN07"
+  },
+  {
+    "id": "room-20",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam họp phiên đầu tiên vào thời điểm nào?",
+    "options": [
+      "Tháng 1/1968",
+      "Tháng 12/1972",
+      "Tháng 4/1975",
+      "Tháng 6/1969"
+    ],
+    "correct": 3,
+    "explanation": "Phiên họp đầu tiên diễn ra ngày 10/6, ngay sau Đại hội đại biểu quốc dân.",
+    "source": "VN07"
+  },
+  {
+    "id": "room-21",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Dấu mốc nào cho thấy sự công nhận quốc tế dành cho Chính phủ Cách mạng lâm thời ngay trong tháng thành lập?",
+    "options": [
+      "Gia nhập Liên Hợp Quốc",
+      "Trở thành thành viên ASEAN",
+      "23 nước thiết lập quan hệ cấp đại sứ",
+      "Đăng cai hội nghị cấp cao Không liên kết"
+    ],
+    "correct": 2,
+    "explanation": "Theo tư liệu của Chính phủ, 23 nước đã công nhận và thiết lập quan hệ ngoại giao trong tháng 6/1969.",
+    "source": "VN07"
+  },
+  {
+    "id": "room-22",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Nhân chứng Nguyễn Xuân Át ghi lại Hà Nội cuối năm 1972 chủ yếu bằng loại tư liệu nào?",
+    "options": [
+      "Bản nhạc",
+      "Tranh sơn mài",
+      "Ảnh báo chí",
+      "Trường ca"
+    ],
+    "correct": 2,
+    "explanation": "Ông là phóng viên ảnh có mặt tại Hà Nội trong những ngày tháng Chạp.",
+    "source": "VN29"
+  },
+  {
+    "id": "room-23",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Ngoài người dân, nhóm cơ sở nào cũng tham gia sơ tán khỏi nội thành Hà Nội năm 1972?",
+    "options": [
+      "Đình, đền và tháp cổ",
+      "Trường học, cơ quan và xí nghiệp",
+      "Cầu, bến phà và đường ray",
+      "Hồ nước, công viên và quảng trường"
+    ],
+    "correct": 1,
+    "explanation": "Việc sơ tán bao gồm cả nơi học tập và làm việc.",
+    "source": "VN26"
+  },
+  {
+    "id": "room-24",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "So với mục tiêu khoảng 30 vạn dân của tháng 4/1972, số người được Hà Nội sơ tán sau đó gần mức nào theo báo cáo?",
+    "options": [
+      "5 vạn",
+      "10 vạn",
+      "50 vạn",
+      "2 vạn"
+    ],
+    "correct": 2,
+    "explanation": "Tổng số người sơ tán gần nửa triệu, vượt con số dự tính ban đầu.",
+    "source": "VN26"
+  },
+  {
+    "id": "room-25",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Cụm từ nào gắn với sự kiện bảo vệ Hà Nội trong tháng 12/1972?",
+    "options": [
+      "Mùa thu lịch sử",
+      "Điện Biên Phủ trên không",
+      "Đồng khởi Bến Tre",
+      "Xô viết Nghệ Tĩnh"
+    ],
+    "correct": 1,
+    "explanation": "Tên gọi gợi liên tưởng đến chiến thắng Điện Biên Phủ năm 1954.",
+    "source": "VN06"
+  },
+  {
+    "id": "room-26",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Cơ sở y tế nào ở Hà Nội được nhắc tới cùng phố Khâm Thiên và khu An Dương khi tưởng niệm tổn thất năm 1972?",
+    "options": [
+      "Bệnh viện Chợ Rẫy",
+      "Bệnh viện Trung ương Huế",
+      "Bệnh viện Bạch Mai",
+      "Bệnh viện Đà Nẵng"
+    ],
+    "correct": 2,
+    "explanation": "Lễ tưởng niệm nhắc đến những tổn thất cả ở khu dân cư và bệnh viện.",
+    "source": "VN18"
+  },
+  {
+    "id": "room-27",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Cố vấn đặc biệt nào cùng Bộ trưởng Xuân Thủy gặp Henry Kissinger tại Paris vào tháng 2/1970?",
+    "options": [
+      "Nguyễn Hữu Thọ",
+      "Lê Đức Thọ",
+      "Huỳnh Tấn Phát",
+      "Tôn Đức Thắng"
+    ],
+    "correct": 1,
+    "explanation": "Cuộc gặp ngày 21/2 mở đầu một giai đoạn trao đổi riêng với Lê Đức Thọ.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-28",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Sự kiện ngoại giao nào diễn ra trong tháng kế tiếp sau 12 ngày đêm ở Hà Nội?",
+    "options": [
+      "Ký Hiệp định Genève",
+      "Thành lập Liên Hợp Quốc",
+      "Ký Hiệp định Paris",
+      "Ký Hiệp định Sơ bộ năm 1946"
+    ],
+    "correct": 2,
+    "explanation": "Tháng 1/1973, các bên ký văn kiện về chấm dứt chiến tranh ở Việt Nam.",
+    "source": "VN06"
+  },
+  {
+    "id": "room-29",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Bản Hiệp định Paris về Việt Nam có cấu trúc nào?",
+    "options": [
+      "9 chương, 23 điều",
+      "23 chương, 9 điều",
+      "5 chương, 12 điều",
+      "12 chương, 19 điều"
+    ],
+    "correct": 0,
+    "explanation": "Bản tổng thuật của Chính phủ ghi nhận chín chương và hai mươi ba điều.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-30",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 1,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Thứ tự nào đúng đối với ba mốc của tiến trình Paris năm 1973?",
+    "options": [
+      "Ký Định ước → ký tắt → ký chính thức",
+      "Ký tắt → ký chính thức → ký Định ước",
+      "Ký chính thức → ký tắt → ký Định ước",
+      "Ký tắt → ký Định ước → ký chính thức"
+    ],
+    "correct": 1,
+    "explanation": "Hai lần ký hiệp định diễn ra ngày 23 và 27/1. Định ước được ký ngày 2/3.",
+    "source": "VN05"
+  },
+  {
+    "id": "room-31",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Ngày Quốc tế Lao động năm 1973, người dân Hà Nội tham dự cuộc mít tinh lớn tại đâu?",
+    "options": [
+      "Quảng trường Ba Đình",
+      "Quảng trường Lâm Viên",
+      "Cầu Trường Tiền",
+      "Bến Ninh Kiều"
+    ],
+    "correct": 0,
+    "explanation": "Hơn mười vạn người dự sự kiện tại quảng trường của Thủ đô.",
+    "source": "VN14"
+  },
+  {
+    "id": "room-32",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "Bộ nào được thành lập tháng 6/1973 từ Bộ Kiến trúc và Ủy ban Kiến thiết cơ bản Nhà nước?",
+    "options": [
+      "Bộ Giáo dục",
+      "Bộ Xây dựng",
+      "Bộ Y tế",
+      "Bộ Ngoại giao"
+    ],
+    "correct": 1,
+    "explanation": "Ủy ban Thường vụ Quốc hội phê chuẩn việc hợp nhất ngày 14/6.",
+    "source": "VN14"
+  },
+  {
+    "id": "room-33",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Hội nghị Trung ương lần thứ 21 bàn nhiệm vụ ở miền Nam sau Hiệp định Paris diễn ra vào tháng nào năm 1973?",
+    "options": [
+      "Tháng 7",
+      "Tháng 2",
+      "Tháng 9",
+      "Tháng 12"
+    ],
+    "correct": 0,
+    "explanation": "Hội nghị tháng 7 xem xét tình hình miền Nam sau hiệp định.",
+    "source": "VN13"
+  },
+  {
+    "id": "room-34",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 0,
+    "prompt": "Trong năm 1974, cả hai vụ của loại cây lương thực nào ở miền Bắc đều được mùa?",
+    "options": [
+      "Lúa mì",
+      "Lúa",
+      "Yến mạch",
+      "Đại mạch"
+    ],
+    "correct": 1,
+    "explanation": "Vụ mùa thuận lợi giúp sản lượng thóc tăng so với năm 1973.",
+    "source": "VN14"
+  },
+  {
+    "id": "room-35",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 1,
+    "prompt": "Tỉnh nào được nhắc tới như địa phương dẫn đầu về năng suất lúa của miền Bắc năm 1974?",
+    "options": [
+      "Thái Bình",
+      "Lạng Sơn",
+      "Hà Giang",
+      "Cao Bằng"
+    ],
+    "correct": 0,
+    "explanation": "Năng suất của Thái Bình đạt hơn bảy tấn thóc mỗi hecta.",
+    "source": "VN14"
+  },
+  {
+    "id": "room-36",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 1,
+    "tier": 2,
+    "prompt": "Từ khoảng 4,47 triệu tấn năm 1973 lên 5,47 triệu tấn năm 1974, sản lượng thóc miền Bắc tăng gần bao nhiêu phần trăm?",
+    "options": [
+      "22%",
+      "4%",
+      "50%",
+      "95%"
+    ],
+    "correct": 0,
+    "explanation": "Phần tăng khoảng một triệu tấn, chia cho mức năm 1973 được khoảng 0,22.",
+    "source": "VN14"
+  },
+  {
+    "id": "room-37",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 0,
+    "prompt": "Sau Tây Nguyên, hai thành phố miền Trung nào gắn tên với cùng một chiến dịch mùa xuân 1975?",
+    "options": [
+      "Vinh và Hà Tĩnh",
+      "Nha Trang và Đà Lạt",
+      "Đồng Hới và Đông Hà",
+      "Huế và Đà Nẵng"
+    ],
+    "correct": 3,
+    "explanation": "Chiến dịch Huế – Đà Nẵng kết thúc trong tháng 3.",
+    "source": "VN13"
+  },
+  {
+    "id": "room-38",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 1,
+    "prompt": "Trong các sự kiện sau, sự kiện nào diễn ra sớm nhất vào tháng 3/1975?",
+    "options": [
+      "Giải phóng tỉnh Quảng Trị",
+      "Giải phóng toàn tỉnh Thừa Thiên",
+      "Giải phóng Đà Nẵng",
+      "Giải phóng thị xã Tam Kỳ"
+    ],
+    "correct": 0,
+    "explanation": "Quảng Trị được giải phóng ngày 19/3, trước các mốc ở Tam Kỳ, Thừa Thiên và Đà Nẵng.",
+    "source": "VN13"
+  },
+  {
+    "id": "room-39",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 2,
+    "tier": 2,
+    "prompt": "Mốc nào đánh dấu cả thành phố Huế và toàn tỉnh Thừa Thiên đã được giải phóng theo tổng thuật của Chính phủ?",
+    "options": [
+      "11/3/1975",
+      "19/3/1975",
+      "30/4/1975",
+      "26/3/1975"
+    ],
+    "correct": 3,
+    "explanation": "Ngày 26/3 là mốc của toàn tỉnh. Việc vào trung tâm thành phố diễn ra trước đó.",
+    "source": "VN13"
+  },
+  {
+    "id": "room-40",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 0,
+    "prompt": "Cây cầu nào của Huế xuất hiện trong ảnh tư liệu ngày 26/3/1975 tại Bảo tàng Lịch sử Quốc gia?",
+    "options": [
+      "Trường Tiền",
+      "Long Biên",
+      "Hàm Rồng",
+      "Hiền Lương"
+    ],
+    "correct": 0,
+    "explanation": "Chú thích ảnh ghi địa điểm trên cầu Trường Tiền ở Huế.",
+    "source": "VN11"
+  },
+  {
+    "id": "room-41",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 1,
+    "prompt": "Chiến dịch giải phóng Sài Gòn – Gia Định mang tên vị lãnh tụ nào?",
+    "options": [
+      "Tôn Đức Thắng",
+      "Phạm Văn Đồng",
+      "Lê Duẩn",
+      "Hồ Chí Minh"
+    ],
+    "correct": 3,
+    "explanation": "Bức điện tháng 4/1975 xác nhận tên gọi Chiến dịch Hồ Chí Minh.",
+    "source": "VN03"
+  },
+  {
+    "id": "room-42",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 3,
+    "tier": 2,
+    "prompt": "Chức vụ Chủ tịch Hội đồng chi viện miền Nam ở Trung ương năm 1975 được giao cho ai?",
+    "options": [
+      "Phạm Văn Đồng",
+      "Lê Thanh Nghị",
+      "Phan Trọng Tuệ",
+      "Nguyễn Hữu Thọ"
+    ],
+    "correct": 0,
+    "explanation": "Thủ tướng Phạm Văn Đồng làm chủ tịch, hai ông Lê Thanh Nghị và Phan Trọng Tuệ làm phó chủ tịch.",
+    "source": "VN03"
+  },
+  {
+    "id": "room-43",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 0,
+    "prompt": "Ngày nào là mốc kết thúc Chiến dịch Hồ Chí Minh?",
+    "options": [
+      "19/5/1959",
+      "27/1/1973",
+      "30/4/1975",
+      "2/9/1945"
+    ],
+    "correct": 2,
+    "explanation": "Chiến dịch kết thúc vào ngày cuối tháng 4 năm 1975.",
+    "source": "VN03"
+  },
+  {
+    "id": "room-44",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 1,
+    "prompt": "Tính cả ngày đầu và ngày cuối, giai đoạn từ 26 đến 30/4/1975 của Chiến dịch Hồ Chí Minh gồm mấy ngày?",
+    "options": [
+      "Ba ngày",
+      "Bốn ngày",
+      "Sáu ngày",
+      "Năm ngày"
+    ],
+    "correct": 3,
+    "explanation": "Các ngày 26, 27, 28, 29 và 30/4 tạo thành năm ngày liên tiếp.",
+    "source": "VN03"
+  },
+  {
+    "id": "room-45",
+    "pool": "room",
+    "revision": 1,
+    "campaign": 2,
+    "wave": 4,
+    "tier": 2,
+    "prompt": "Trong tư liệu về cuối tháng 4/1975, bức ảnh chụp tại Sa Đéc được bảo tàng chú thích thuộc địa phương nào?",
+    "options": [
+      "Bến Tre",
+      "Tây Ninh",
+      "Đồng Tháp",
+      "Vĩnh Long"
+    ],
+    "correct": 2,
+    "explanation": "Chú thích gắn hình ảnh tiếp quản thị xã Sa Đéc ngày 30/4 với Đồng Tháp.",
+    "source": "VN03"
+  },
+  {
+    "id": "tutorial-01",
+    "pool": "tutorial",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 0,
+    "prompt": "Nhà thơ nào là tác giả bài “Đồng chí”?",
+    "options": [
+      "Chính Hữu",
+      "Vũ Cao",
+      "Phạm Tiến Duật",
+      "Xuân Diệu"
+    ],
+    "correct": 0,
+    "explanation": "Chính Hữu viết về tình đồng đội trong bài thơ này.",
+    "source": "VN24"
+  },
+  {
+    "id": "tutorial-02",
+    "pool": "tutorial",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 1,
+    "prompt": "“Núi đôi” là tác phẩm của nhà thơ nào?",
+    "options": [
+      "Chính Hữu",
+      "Vũ Cao",
+      "Phạm Tiến Duật",
+      "Tố Hữu"
+    ],
+    "correct": 1,
+    "explanation": "Vũ Cao là tác giả bài thơ “Núi đôi”.",
+    "source": "VN24"
+  },
+  {
+    "id": "tutorial-03",
+    "pool": "tutorial",
+    "revision": 1,
+    "campaign": 0,
+    "wave": 0,
+    "tier": 2,
+    "prompt": "Ai là đạo diễn của bộ phim “Mẹ vắng nhà”?",
+    "options": [
+      "Nguyễn Khánh Dư",
+      "Nguyễn Hải Ninh",
+      "Hồng Sến",
+      "Đặng Nhật Minh"
+    ],
+    "correct": 0,
+    "explanation": "Báo Điện tử Chính phủ nhắc tới bộ phim trong bài viết về đạo diễn Nguyễn Khánh Dư.",
+    "source": "VN24"
+  }
+]

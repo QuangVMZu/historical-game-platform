@@ -1,0 +1,15 @@
+packages:
+  - apps/*
+  - packages/*
+nodeLinker: hoisted
+allowBuilds:
+  esbuild: true
+  protobufjs: true
+  re2: false
+  '@firebase/util': false
+  unrs-resolver: false
+
+overrides:
+  'basic-ftp@<6.2.4': 6.2.6
+  '@grpc/grpc-js@<1.13.6': 1.13.7
+  'zod@<4.6.6': 4.6.7

@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "MILITIA",
+    "kind": "sheet",
+    "uri": "/assets/units/infantry/militia/MILITIA.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "MILITIA",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 124698,
+    "decoded": 1900800,
+    "sha256": "ac66cf8d89b5dad8fae34a74d8868aeb883e867405d4888162593e8385532e31",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "MILITIA_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/MILITIA.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 8416,
+    "decoded": 147456,
+    "sha256": "3f27673bbfc4544cc8fa54a0da6d4eb963265fcf570d99b9f8a1d00c8eb45497",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "REGULAR",
+    "kind": "sheet",
+    "uri": "/assets/units/infantry/regulars/REGULAR.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "REGULAR",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 121612,
+    "decoded": 1900800,
+    "sha256": "2903ea04ca372b58e5537c1b44b59996232a9368ad266be0fe61e66d59139d9a",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "REGULAR_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/REGULAR.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 9156,
+    "decoded": 147456,
+    "sha256": "9aca29f8258f59d0ab38cf9b796317338f137d3c816338569ba4e7ca2502db26",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "GUERRILLA",
+    "kind": "sheet",
+    "uri": "/assets/units/infantry/guerrilla/GUERRILLA.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "GUERRILLA",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 128090,
+    "decoded": 1900800,
+    "sha256": "a9190e1127117d7137a01da90cb2b39b0cee6d8ec78420a5969ec69b98cc9895",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "GUERRILLA_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/GUERRILLA.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 8766,
+    "decoded": 147456,
+    "sha256": "e2f43d04d22b19d758fc0c8ef07bb46b4797e2cdcffedc2ccaef34cccc169a4a",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "ARMOR",
+    "kind": "sheet",
+    "uri": "/assets/units/tanks/ARMOR.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "ARMOR",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 107800,
+    "decoded": 1900800,
+    "sha256": "eba60292d872eef5480a2ab534ccc6dbad946d95b0c2d3885a671a2371874ce8",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "ARMOR_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/ARMOR.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 7598,
+    "decoded": 147456,
+    "sha256": "792fa29bc45f77153f0d2423fed78ea4e67d189804c75356b68be26cc8bb7193",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "MORTAR",
+    "kind": "sheet",
+    "uri": "/assets/units/mortar/MORTAR.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "MORTAR",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 106044,
+    "decoded": 1900800,
+    "sha256": "95ac5d7697108905f8f0fb03bb30fac5c4651c190c51db3aa42fad249bdb5660",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "MORTAR_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/MORTAR.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 7542,
+    "decoded": 147456,
+    "sha256": "b7caca0651a4a12c93225435e4cbf6aea321e2d12cc26f17f132044a4e0b1774",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "AIR_GUARD",
+    "kind": "sheet",
+    "uri": "/assets/units/protection/air-guard/AIR_GUARD.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "AIR_GUARD",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 114226,
+    "decoded": 1900800,
+    "sha256": "5bd200df07871224380c06f15006b6217105323d67802082d06c70f6948044c5",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "AIR_GUARD_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/AIR_GUARD.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 8634,
+    "decoded": 147456,
+    "sha256": "3826b98af79919ac43794f23cdae4e343b41cdf29a6df847aec3ef4072450afb",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "BREAKER",
+    "kind": "sheet",
+    "uri": "/assets/units/protection/anti-armor/BREAKER.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "BREAKER",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 106694,
+    "decoded": 1900800,
+    "sha256": "af9fa90599c3e137fd7b0fae92d3b608e62933f973d6478382e248a19b6b7ff6",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "BREAKER_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/BREAKER.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 7996,
+    "decoded": 147456,
+    "sha256": "8b07efbef90093ff209535324679bec1619b5928436b0a8bb592abc161b2776c",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "LOGISTICS",
+    "kind": "sheet",
+    "uri": "/assets/units/logistics/LOGISTICS.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "LOGISTICS",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 113764,
+    "decoded": 1900800,
+    "sha256": "4ce318a7bdddca92bd66b56e91a91b65bba70d126c5e7a21ef438ace642a71b7",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "LOGISTICS_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/LOGISTICS.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 8762,
+    "decoded": 147456,
+    "sha256": "d339466875fc875b25b1dec643d5ab2ce22e9bf2b6e90de5aa6f0cf9e15677e3",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "MEDICAL",
+    "kind": "sheet",
+    "uri": "/assets/units/medical/MEDICAL.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "MEDICAL",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 103250,
+    "decoded": 1900800,
+    "sha256": "dae7b3f980ef6be1d97d085082af3a823ea3e8c7346c9bfdde3d01b38fd129ea",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "MEDICAL_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/MEDICAL.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 7534,
+    "decoded": 147456,
+    "sha256": "40ea30c63e08931d27f5cfb0a14f8e794b9f7d948c0ee500c2d8c2d388eb4493",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "ENGINEERS",
+    "kind": "sheet",
+    "uri": "/assets/units/engineers/ENGINEERS.webp",
+    "version": "mini-2.2",
+    "width": 1320,
+    "height": 360,
+    "size": 124,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "columns": 11,
+    "rows": 3,
+    "atlas": "ENGINEERS",
+    "frames": 33,
+    "scope": "friendly",
+    "preload": "map",
+    "bytes": 111410,
+    "decoded": 1900800,
+    "sha256": "fecf8c80167b6cb3551b8142715482cd205ad3d7d7d27ba1ff921ea3e721d8e3",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "ENGINEERS_PORTRAIT",
+    "kind": "portrait",
+    "uri": "/assets/portraits/ENGINEERS.webp",
+    "version": "mini-2.2",
+    "width": 192,
+    "height": 192,
+    "size": 75,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "friendly",
+    "preload": "roster",
+    "bytes": 9096,
+    "decoded": 147456,
+    "sha256": "95b1f1293e5f94637144de140c321b20e467d323b2ebe5dbf8fa52250159d435",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "FOOT",
+    "kind": "sheet",
+    "uri": "/assets/units/opponents/FOOT.webp",
+    "version": "mini-2.2",
+    "width": 768,
+    "height": 768,
+    "size": 73,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "columns": 8,
+    "rows": 8,
+    "atlas": "FOOT",
+    "frames": 64,
+    "scope": "opponent",
+    "preload": "map",
+    "bytes": 149590,
+    "decoded": 2359296,
+    "sha256": "5d966cd8c1a20fa25a20eb5f08307b0cd6d893bd8984af185683c717bddc7a91",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "SCOUT",
+    "kind": "sheet",
+    "uri": "/assets/units/opponents/SCOUT.webp",
+    "version": "mini-2.2",
+    "width": 768,
+    "height": 768,
+    "size": 73,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "columns": 8,
+    "rows": 8,
+    "atlas": "SCOUT",
+    "frames": 64,
+    "scope": "opponent",
+    "preload": "map",
+    "bytes": 140520,
+    "decoded": 2359296,
+    "sha256": "57b63e772ea1ea414b7feed53531dd8e019c9ced3eb94d2f92f4d2567938d964",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "WHEEL",
+    "kind": "sheet",
+    "uri": "/assets/units/opponents/WHEEL.webp",
+    "version": "mini-2.2",
+    "width": 768,
+    "height": 768,
+    "size": 99,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "columns": 8,
+    "rows": 8,
+    "atlas": "WHEEL",
+    "frames": 64,
+    "scope": "opponent",
+    "preload": "map",
+    "bytes": 105350,
+    "decoded": 2359296,
+    "sha256": "1d0b322916739ddb127ff1ec2f425374fce7a67dc7be6ae9d0601ea79937fe56",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "TRACK",
+    "kind": "sheet",
+    "uri": "/assets/units/opponents/TRACK.webp",
+    "version": "mini-2.2",
+    "width": 768,
+    "height": 768,
+    "size": 99,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "columns": 8,
+    "rows": 8,
+    "atlas": "TRACK",
+    "frames": 64,
+    "scope": "opponent",
+    "preload": "map",
+    "bytes": 111570,
+    "decoded": 2359296,
+    "sha256": "e167defe78850838491321b52ad55949d8b0344db5f85a0b513a57a71c655836",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "AIR",
+    "kind": "sheet",
+    "uri": "/assets/units/opponents/AIR.webp",
+    "version": "mini-2.2",
+    "width": 768,
+    "height": 768,
+    "size": 99,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "columns": 8,
+    "rows": 8,
+    "atlas": "AIR",
+    "frames": 64,
+    "scope": "opponent",
+    "preload": "map",
+    "bytes": 131764,
+    "decoded": 2359296,
+    "sha256": "618faf8b8204ef5558efa6886c162c72beb2663ec712139b9ac1402a2bceb8f4",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "BASE",
+    "kind": "sheet",
+    "uri": "/assets/buildings/BASE.webp",
+    "version": "mini-2.2",
+    "width": 1280,
+    "height": 480,
+    "size": 150,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      160,
+      160
+    ],
+    "columns": 8,
+    "rows": 3,
+    "atlas": "BASE",
+    "frames": 24,
+    "scope": "base",
+    "preload": "map",
+    "bytes": 130844,
+    "decoded": 2457600,
+    "sha256": "b4c7418db2b48fa011ce9f1f21375b6eeb10337ace9515c138236bd45fbc6c3a",
+    "provenance": "OWN-MINI"
+  },
+  {
+    "id": "GROUND_0_low",
+    "kind": "terrain",
+    "uri": "/rung-low.webp",
+    "version": "mini-2.2",
+    "width": 720,
+    "height": 480,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      720,
+      480
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-0",
+    "preload": "campaign",
+    "bytes": 73618,
+    "decoded": 1382400,
+    "sha256": "f980cdc7fa96b75b3073505955d95c38882313eaceddfa55efabc94f2bdf48c3",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_0_medium",
+    "kind": "terrain",
+    "uri": "/rung-medium.webp",
+    "version": "mini-2.2",
+    "width": 960,
+    "height": 640,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      960,
+      640
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-0",
+    "preload": "campaign",
+    "bytes": 246180,
+    "decoded": 2457600,
+    "sha256": "e5853453aecdbaa2da01a4be2678c2689b16a15bb7f8e2a66d2bc0ab602143ac",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_0_high",
+    "kind": "terrain",
+    "uri": "/rung-high.webp",
+    "version": "mini-2.2",
+    "width": 1440,
+    "height": 960,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      1440,
+      960
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-0",
+    "preload": "campaign",
+    "bytes": 602890,
+    "decoded": 5529600,
+    "sha256": "c3f29c1af5791a5def0ee9ade016c7d8c247ea1a532de040e7cc2d3592dd146a",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_1_low",
+    "kind": "terrain",
+    "uri": "/pho-low.webp",
+    "version": "mini-2.2",
+    "width": 720,
+    "height": 480,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      720,
+      480
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-1",
+    "preload": "campaign",
+    "bytes": 99412,
+    "decoded": 1382400,
+    "sha256": "7e16d6f5568cc3ba1b82b290a08b3faaf36580ce61fb3d94049a38bb8d70e84d",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_1_medium",
+    "kind": "terrain",
+    "uri": "/pho-medium.webp",
+    "version": "mini-2.2",
+    "width": 960,
+    "height": 640,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      960,
+      640
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-1",
+    "preload": "campaign",
+    "bytes": 293176,
+    "decoded": 2457600,
+    "sha256": "ac35f767f617969a12c50734307378c216eb652c16780bd1a8ce91a6c64010c2",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_1_high",
+    "kind": "terrain",
+    "uri": "/pho-high.webp",
+    "version": "mini-2.2",
+    "width": 1440,
+    "height": 960,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      1440,
+      960
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-1",
+    "preload": "campaign",
+    "bytes": 696090,
+    "decoded": 5529600,
+    "sha256": "343491dde8860287221c9fc6cab035cf36d06a97a8afbdc8fbae8abd053601de",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_2_low",
+    "kind": "terrain",
+    "uri": "/dong-low.webp",
+    "version": "mini-2.2",
+    "width": 720,
+    "height": 480,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      720,
+      480
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-2",
+    "preload": "campaign",
+    "bytes": 88068,
+    "decoded": 1382400,
+    "sha256": "203694e144d2be269d497d9e5324f079e59480d588d72b40865c21eae4ea6e93",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_2_medium",
+    "kind": "terrain",
+    "uri": "/dong-medium.webp",
+    "version": "mini-2.2",
+    "width": 960,
+    "height": 640,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      960,
+      640
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-2",
+    "preload": "campaign",
+    "bytes": 276416,
+    "decoded": 2457600,
+    "sha256": "41df71f3e6cb3c8f07114cafd8279c8e926425005f2fada4b07469cbfef9f4b8",
+    "provenance": "V1-PAINT"
+  },
+  {
+    "id": "GROUND_2_high",
+    "kind": "terrain",
+    "uri": "/dong-high.webp",
+    "version": "mini-2.2",
+    "width": 1440,
+    "height": 960,
+    "size": 1600,
+    "dpr": [
+      1,
+      2
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "bounds": [
+      0,
+      0,
+      1440,
+      960
+    ],
+    "columns": 1,
+    "rows": 1,
+    "atlas": null,
+    "frames": 1,
+    "scope": "campaign-2",
+    "preload": "campaign",
+    "bytes": 683246,
+    "decoded": 5529600,
+    "sha256": "6563e763da9fe5d0ff3b3c056027b69c24202e5c4609da10dc3d04d8a1dcfca7",
+    "provenance": "V1-PAINT"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$room": {
+        "snapshot": {
+          "state": {
+            ".read": "auth != null && root.child('rooms').child($room).child('snapshot/access').child(auth.uid).exists()"
+          }
+        },
+        "liveProgress": {
+          ".read": "auth != null && root.child('rooms').child($room).child('snapshot/access').child(auth.uid).exists()"
+        },
+        "presence": {
+          ".read": "auth != null && root.child('rooms').child($room).child('snapshot/access').child(auth.uid).exists()",
+          "$pid": {
+            "$tab": {
+              ".write": "auth != null && root.child('rooms').child($room).child('snapshot/access').child(auth.uid).val() === $pid && $tab.matches(/^[a-zA-Z0-9-]{12,48}$/)",
+              ".validate": "newData.val() === true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

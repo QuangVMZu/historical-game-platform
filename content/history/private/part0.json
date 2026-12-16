@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "LS1 1",
+    "revisionId": "LS1 1.1",
+    "type": "single",
+    "locale": "vi",
+    "prompt": "Đoàn nào gắn với việc mở đường Trường Sơn năm 1959?",
+    "interaction": {
+      "options": [
+        "Đoàn 301",
+        "Đoàn 559",
+        "Đoàn 759"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Đoàn nào gắn với việc mở đường Trường Sơn năm 1959?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đoàn 559"
+      ],
+      "explanation": "Bảo tàng ghi nhận Đoàn 559 đảm nhận việc mở tuyến đường bộ."
+    }
+  },
+  {
+    "id": "LS1 2",
+    "revisionId": "LS1 2.1",
+    "type": "boolean",
+    "locale": "vi",
+    "prompt": "Phong trào Ba đảm đang bắt nguồn từ một sáng kiến ở Đan Phượng.",
+    "interaction": {
+      "options": [
+        "Sai",
+        "Đúng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Phong trào Ba đảm đang bắt nguồn từ một sáng kiến ở Đan Phượng.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đúng"
+      ],
+      "explanation": "Hội Phụ nữ địa phương này được ghi nhận là nơi khởi xướng."
+    }
+  },
+  {
+    "id": "LS1 3",
+    "revisionId": "LS1 3.1",
+    "type": "timeline",
+    "locale": "vi",
+    "prompt": "Xếp ba sự kiện của thập niên 1960 từ sớm đến muộn.",
+    "interaction": {
+      "options": [
+        "Khai mạc đàm phán hai bên tại Paris",
+        "Phát động Ba sẵn sàng ở Hà Nội",
+        "Phát động Ba đảm nhiệm"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Phân biệt trình tự thời gian · Xếp ba sự kiện của thập niên 1960 từ sớm đến muộn.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN09",
+      "VN10",
+      "VN05"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Phát động Ba sẵn sàng ở Hà Nội",
+        "Phát động Ba đảm nhiệm",
+        "Khai mạc đàm phán hai bên tại Paris"
+      ],
+      "explanation": "Ba mốc tương ứng tháng 8/1964, tháng 3/1965 và tháng 5/1968."
+    }
+  },
+  {
+    "id": "LS1 4",
+    "revisionId": "LS1 4.1",
+    "type": "fill",
+    "locale": "vi",
+    "prompt": "Điền năm thành lập Đoàn 559. Ngày truyền thống là 19/5/____.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Điền năm thành lập Đoàn 559. Ngày truyền thống là 19/5/____.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "1959"
+      ],
+      "explanation": "Tháng 5 năm này là thời điểm đơn vị nhận nhiệm vụ."
+    }
+  },
+  {
+    "id": "LS1 5",
+    "revisionId": "LS1 5.1",
+    "type": "multiple",
+    "locale": "vi",
+    "prompt": "Chọn hai lĩnh vực đời sống trong nội dung Ba đảm đang.",
+    "interaction": {
+      "options": [
+        "Công việc gia đình",
+        "Sản xuất",
+        "Tổ chức tổng tuyển cử",
+        "Đàm phán hiệp định"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Chọn hai lĩnh vực đời sống trong nội dung Ba đảm đang.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Sản xuất",
+        "Công việc gia đình"
+      ],
+      "explanation": "Phong trào kết hợp lao động tại nơi làm việc và chăm lo gia đình."
+    }
+  },
+  {
+    "id": "LS1 6",
+    "revisionId": "LS1 6.1",
+    "type": "match",
+    "locale": "vi",
+    "prompt": "Ghép đoàn vận tải với loại hình được mô tả trong tư liệu thành lập.",
+    "interaction": {
+      "options": [
+        "Đường biển",
+        "Đường bộ qua Trường Sơn"
+      ],
+      "stems": [
+        "Đoàn 559",
+        "Đoàn 759"
+      ]
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Liên hệ nhân vật, địa điểm và sự kiện · Ghép đoàn vận tải với loại hình được mô tả trong tư liệu thành lập.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01",
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đường bộ qua Trường Sơn",
+        "Đường biển"
+      ],
+      "explanation": "Hai lực lượng được lập cách nhau hai năm với hai hình thức vận tải khác nhau."
+    }
+  },
+  {
+    "id": "LS1 7",
+    "revisionId": "LS1 7.1",
+    "type": "short",
+    "locale": "vi",
+    "prompt": "Năm 1968 gắn với Tết nào? Viết hai tiếng theo can chi.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Năm 1968 gắn với Tết nào? Viết hai tiếng theo can chi.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN05"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Mậu Thân"
+      ],
+      "explanation": "Niên biểu ngoại giao nhắc đến Tết Mậu Thân trước các tiếp xúc tại Paris."
+    }
+  },
+  {
+    "id": "LS1 8",
+    "revisionId": "LS1 8.1",
+    "type": "scenario",
+    "locale": "vi",
+    "prompt": "Bạn biên tập chú thích ảnh Đoàn 559 dùng xe cơ giới. Khoảng năm nào khớp chú thích của bảo tàng?",
+    "interaction": {
+      "options": [
+        "1945–1946",
+        "1964–1965",
+        "1976–1977"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Đối chiếu chú thích với tư liệu · Bạn biên tập chú thích ảnh Đoàn 559 dùng xe cơ giới. Khoảng năm nào khớp chú thích của bảo tàng?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "1964–1965"
+      ],
+      "explanation": "Bức ảnh được ghi niên đại giữa thập niên 1960."
+    }
+  },
+  {
+    "id": "LS1 9",
+    "revisionId": "LS1 9.1",
+    "type": "single",
+    "locale": "vi",
+    "prompt": "Chuyến tàu gỗ tháng 10/1962 cập bến Vàm Lũng thuộc tỉnh nào?",
+    "interaction": {
+      "options": [
+        "Bến Tre",
+        "Cà Mau",
+        "Quảng Nam"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Chuyến tàu gỗ tháng 10/1962 cập bến Vàm Lũng thuộc tỉnh nào?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Cà Mau"
+      ],
+      "explanation": "Chặng đường biển kết thúc ở Vàm Lũng, Cà Mau ngày 16/10."
+    }
+  },
+  {
+    "id": "LS110",
+    "revisionId": "LS110.1",
+    "type": "fill",
+    "locale": "vi",
+    "prompt": "Theo Thành đoàn Hà Nội, mốc phát động Ba sẵn sàng là ngày ____ tháng 8/1964. Điền số.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Theo Thành đoàn Hà Nội, mốc phát động Ba sẵn sàng là ngày ____ tháng 8/1964. Điền số.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN09"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "9",
+        "09"
+      ],
+      "explanation": "Ngày 7 là buổi họp quyết định, còn ngày 9 gắn với sự kiện phát động."
+    }
+  },
+  {
+    "id": "LS111",
+    "revisionId": "LS111.1",
+    "type": "single",
+    "locale": "vi",
+    "prompt": "Ai là đoàn trưởng đầu tiên được bài viết về Đoàn 559 nhắc tới?",
+    "interaction": {
+      "options": [
+        "Nguyễn Thạnh",
+        "Nguyễn Văn Vịnh",
+        "Võ Bẩm"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Ai là đoàn trưởng đầu tiên được bài viết về Đoàn 559 nhắc tới?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Võ Bẩm"
+      ],
+      "explanation": "Võ Bẩm đứng đầu đoàn công tác khi chuẩn bị mở đường."
+    }
+  },
+  {
+    "id": "LS112",
+    "revisionId": "LS112.1",
+    "type": "short",
+    "locale": "vi",
+    "prompt": "Trước khi đổi tên, phong trào Ba đảm đang có tên gì?",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Trước khi đổi tên, phong trào Ba đảm đang có tên gì?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Ba đảm nhiệm"
+      ],
+      "explanation": "Chỉ thị tháng 3/1965 dùng tên ban đầu này."
+    }
+  },
+  {
+    "id": "LS113",
+    "revisionId": "LS113.1",
+    "type": "boolean",
+    "locale": "vi",
+    "prompt": "Hội nghị Paris tháng 5/1968 bắt đầu ngay với bốn bên.",
+    "interaction": {
+      "options": [
+        "Sai",
+        "Đúng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Hội nghị Paris tháng 5/1968 bắt đầu ngay với bốn bên.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN05"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Sai"
+      ],
+      "explanation": "Thời kỳ đầu là cuộc đàm phán hai bên. Hội nghị bốn bên diễn ra vào năm sau."
+    }
+  },
+  {
+    "id": "LS114",
+    "revisionId": "LS114.1",
+    "type": "multiple",
+    "locale": "vi",
+    "prompt": "Chọn hai địa phương có thuyền gỗ đi báo cáo tình hình trong giai đoạn giữa 1961 đến giữa 1962 theo đề cương.",
+    "interaction": {
+      "options": [
+        "Bến Tre",
+        "Hà Giang",
+        "Lào Cai",
+        "Trà Vinh"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Chọn hai địa phương có thuyền gỗ đi báo cáo tình hình trong giai đoạn giữa 1961 đến giữa 1962 theo đề cương.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Bến Tre",
+        "Trà Vinh"
+      ],
+      "explanation": "Cả Bến Tre và Trà Vinh nằm trong nhóm bốn địa phương được liệt kê."
+    }
+  },
+  {
+    "id": "LS115",
+    "revisionId": "LS115.1",
+    "type": "scenario",
+    "locale": "vi",
+    "prompt": "Cần xếp sự kiện chuyến hàng đầu tiên vượt Trường Sơn vào hồ sơ tháng nào của năm 1959?",
+    "interaction": {
+      "options": [
+        "Tháng 12",
+        "Tháng 4",
+        "Tháng 8"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "ranked",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Đối chiếu chú thích với tư liệu · Cần xếp sự kiện chuyến hàng đầu tiên vượt Trường Sơn vào hồ sơ tháng nào của năm 1959?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Tháng 8"
+      ],
+      "explanation": "Bài lịch sử Đoàn 559 ghi ngày 13/8 cho chuyến này."
+    }
+  },
+  {
+    "id": "LS116",
+    "revisionId": "LS116.1",
+    "type": "image",
+    "locale": "vi",
+    "prompt": "Địa hình trong tranh gợi tuyến đường lịch sử nào của chương mở đầu?",
+    "interaction": {
+      "options": [
+        "Đường Hồ Chí Minh trên biển",
+        "Đường Trường Sơn",
+        "Đường phố Hà Nội"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Liên hệ tranh và bối cảnh lịch sử · Địa hình trong tranh gợi tuyến đường lịch sử nào của chương mở đầu?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [
+      "/rung.png"
+    ],
+    "publicAccessibilityText": "Một con đường đất uốn qua rừng và suối.",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đường Trường Sơn"
+      ],
+      "explanation": "Tranh rừng núi gợi tuyến vận tải trên bộ mang tên dãy Trường Sơn."
+    }
+  },
+  {
+    "id": "LS117",
+    "revisionId": "LS117.1",
+    "type": "map",
+    "locale": "vi",
+    "prompt": "Trên lược đồ, chọn thành phố có bến Đồ Sơn nơi tàu gỗ khởi hành tháng 10/1962.",
+    "interaction": {
+      "options": [
+        "Hà Nội",
+        "Hải Phòng",
+        "Đà Nẵng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Định vị sự kiện theo địa danh · Trên lược đồ, chọn thành phố có bến Đồ Sơn nơi tàu gỗ khởi hành tháng 10/1962.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [
+      "viet-nam-schematic"
+    ],
+    "publicAccessibilityText": "Lược đồ từ Bắc xuống Nam, không theo tỷ lệ. Các địa danh được ghi trên hình và có nút chọn bên dưới.",
+    "sourceRefs": [
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Hải Phòng"
+      ],
+      "explanation": "Theo đề cương, tàu xuất phát từ Đồ Sơn thuộc Hải Phòng."
+    }
+  },
+  {
+    "id": "LS118",
+    "revisionId": "LS118.1",
+    "type": "single",
+    "locale": "vi",
+    "prompt": "Tổ chức nào ra quyết định phát động Ba sẵn sàng tại Hà Nội?",
+    "interaction": {
+      "options": [
+        "Ban Thường vụ Thành đoàn Hà Nội",
+        "Hội Phụ nữ Đan Phượng",
+        "Hội đồng Chính phủ"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Tổ chức nào ra quyết định phát động Ba sẵn sàng tại Hà Nội?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN09"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Ban Thường vụ Thành đoàn Hà Nội"
+      ],
+      "explanation": "Cuộc họp tại Thành đoàn vào đêm 7/8/1964 dẫn đến quyết định này."
+    }
+  },
+  {
+    "id": "LS119",
+    "revisionId": "LS119.1",
+    "type": "fill",
+    "locale": "vi",
+    "prompt": "Tháng 3/1965, phong trào của Hội Liên hiệp Phụ nữ được phát động theo Chỉ thị số ____.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Tháng 3/1965, phong trào của Hội Liên hiệp Phụ nữ được phát động theo Chỉ thị số ____.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "03",
+        "3"
+      ],
+      "explanation": "Chỉ thị 03 là mốc phát động ở cấp trung ương."
+    }
+  },
+  {
+    "id": "LS120",
+    "revisionId": "LS120.1",
+    "type": "timeline",
+    "locale": "vi",
+    "prompt": "Xếp các mốc hình thành hai tuyến vận tải.",
+    "interaction": {
+      "options": [
+        "Mở đường Trường Sơn",
+        "Thành lập Đoàn 759",
+        "Tàu gỗ cập Vàm Lũng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Phân biệt trình tự thời gian · Xếp các mốc hình thành hai tuyến vận tải.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01",
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Mở đường Trường Sơn",
+        "Thành lập Đoàn 759",
+        "Tàu gỗ cập Vàm Lũng"
+      ],
+      "explanation": "Các mốc lần lượt thuộc năm 1959, 1961 và 1962."
+    }
+  },
+  {
+    "id": "LS121",
+    "revisionId": "LS121.1",
+    "type": "match",
+    "locale": "vi",
+    "prompt": "Ghép người với vai trò trong giai đoạn đầu của Đoàn 559.",
+    "interaction": {
+      "options": [
+        "Chính ủy",
+        "Phổ biến nhiệm vụ ngày 19/5"
+      ],
+      "stems": [
+        "Nguyễn Thạnh",
+        "Nguyễn Văn Vịnh"
+      ]
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Liên hệ nhân vật, địa điểm và sự kiện · Ghép người với vai trò trong giai đoạn đầu của Đoàn 559.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Chính ủy",
+        "Phổ biến nhiệm vụ ngày 19/5"
+      ],
+      "explanation": "Tư liệu phân biệt chính ủy của đoàn và người phổ biến nhiệm vụ."
+    }
+  },
+  {
+    "id": "LS122",
+    "revisionId": "LS122.1",
+    "type": "boolean",
+    "locale": "vi",
+    "prompt": "Đại hội Ba đảm đang lần thứ nhất của phụ nữ Thủ đô diễn ra trước tháng 3/1965.",
+    "interaction": {
+      "options": [
+        "Sai",
+        "Đúng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Đại hội Ba đảm đang lần thứ nhất của phụ nữ Thủ đô diễn ra trước tháng 3/1965.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Sai"
+      ],
+      "explanation": "Đại hội đầu tiên diễn ra vào tháng 12 năm đó."
+    }
+  },
+  {
+    "id": "LS123",
+    "revisionId": "LS123.1",
+    "type": "short",
+    "locale": "vi",
+    "prompt": "Điền số hiệu quyết định lập Đoàn 759, gồm cả phần sau dấu gạch chéo.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Điền số hiệu quyết định lập Đoàn 759, gồm cả phần sau dấu gạch chéo.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "97/QP"
+      ],
+      "explanation": "Quyết định 97/QP được ban hành ngày 23/10/1961."
+    }
+  },
+  {
+    "id": "LS124",
+    "revisionId": "LS124.1",
+    "type": "multiple",
+    "locale": "vi",
+    "prompt": "Chọn hai tên cùng chỉ tuyến trên bộ trong bài viết về Đoàn 559.",
+    "interaction": {
+      "options": [
+        "Đường Hàng Ngang",
+        "Đường Hồ Chí Minh",
+        "Đường Trường Sơn",
+        "Đường biển"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Chọn hai tên cùng chỉ tuyến trên bộ trong bài viết về Đoàn 559.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đường Hồ Chí Minh",
+        "Đường Trường Sơn"
+      ],
+      "explanation": "Tuyến qua Trường Sơn còn được biết đến với tên Đường Hồ Chí Minh."
+    }
+  },
+  {
+    "id": "LS125",
+    "revisionId": "LS125.1",
+    "type": "single",
+    "locale": "vi",
+    "prompt": "Ai gợi ý đổi tên phong trào của phụ nữ thành Ba đảm đang?",
+    "interaction": {
+      "options": [
+        "Hồ Chí Minh",
+        "Phạm Văn Đồng",
+        "Tạ Thị Kiều"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Ai gợi ý đổi tên phong trào của phụ nữ thành Ba đảm đang?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Hồ Chí Minh"
+      ],
+      "explanation": "Bài tổng kết của Hội ghi nhận gợi ý của Chủ tịch Hồ Chí Minh."
+    }
+  },
+  {
+    "id": "LS126",
+    "revisionId": "LS126.1",
+    "type": "match",
+    "locale": "vi",
+    "prompt": "Ghép vai trò với người trên chuyến tàu tháng 10/1962.",
+    "interaction": {
+      "options": [
+        "Bông Văn Dĩa",
+        "Lê Văn Một"
+      ],
+      "stems": [
+        "Thuyền trưởng",
+        "Chính trị viên"
+      ]
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 2,
+    "learningObjective": "Liên hệ nhân vật, địa điểm và sự kiện · Ghép vai trò với người trên chuyến tàu tháng 10/1962.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN08"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Lê Văn Một",
+        "Bông Văn Dĩa"
+      ],
+      "explanation": "Tư liệu hành trình ghi cả hai người cùng 11 thủy thủ."
+    }
+  },
+  {
+    "id": "LS127",
+    "revisionId": "LS127.1",
+    "type": "scenario",
+    "locale": "vi",
+    "prompt": "Bạn cần phân biệt tuyên bố sẵn sàng tiếp xúc với ngày mở hội nghị hai bên. Tuyên bố thuộc tháng nào năm 1968?",
+    "interaction": {
+      "options": [
+        "Tháng 4",
+        "Tháng 5",
+        "Tháng 8"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Đối chiếu chú thích với tư liệu · Bạn cần phân biệt tuyên bố sẵn sàng tiếp xúc với ngày mở hội nghị hai bên. Tuyên bố thuộc tháng nào năm 1968?",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN05"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Tháng 4"
+      ],
+      "explanation": "Ngày 3/4 có tuyên bố của Chính phủ Việt Nam Dân chủ Cộng hòa. Đàm phán mở trong tháng 5."
+    }
+  },
+  {
+    "id": "LS128",
+    "revisionId": "LS128.1",
+    "type": "fill",
+    "locale": "vi",
+    "prompt": "Hội nghị Trung ương lần thứ ____ được nhắc trong bối cảnh mở đường Trường Sơn năm 1959. Điền số.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Hội nghị Trung ương lần thứ ____ được nhắc trong bối cảnh mở đường Trường Sơn năm 1959. Điền số.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN01"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "15"
+      ],
+      "explanation": "Nghị quyết Hội nghị 15 là một phần bối cảnh trước khi đơn vị được lập."
+    }
+  },
+  {
+    "id": "LS129",
+    "revisionId": "LS129.1",
+    "type": "boolean",
+    "locale": "vi",
+    "prompt": "Theo niên sử Thăng Long, chiến tranh đã lan đến Hà Nội từ giữa năm 1966.",
+    "interaction": {
+      "options": [
+        "Sai",
+        "Đúng"
+      ],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Theo niên sử Thăng Long, chiến tranh đã lan đến Hà Nội từ giữa năm 1966.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN06"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "Đúng"
+      ],
+      "explanation": "Mốc giữa năm 1966 có trước các sự kiện tháng 12/1972."
+    }
+  },
+  {
+    "id": "LS130",
+    "revisionId": "LS130.1",
+    "type": "short",
+    "locale": "vi",
+    "prompt": "Có bao nhiêu phụ nữ nhận Huy hiệu Bác Hồ tại đại hội đầu tiên của phong trào ở Thủ đô? Điền số.",
+    "interaction": {
+      "options": [],
+      "stems": []
+    },
+    "chapterId": 0,
+    "pool": "practice",
+    "topicTags": [
+      "Trường Sơn và hậu phương"
+    ],
+    "curriculumTags": [
+      "VNR202"
+    ],
+    "difficulty": 1,
+    "learningObjective": "Nhận biết dữ kiện lịch sử · Có bao nhiêu phụ nữ nhận Huy hiệu Bác Hồ tại đại hội đầu tiên của phong trào ở Thủ đô? Điền số.",
+    "points": 1,
+    "timeLimitSeconds": 60,
+    "assetRefs": [],
+    "publicAccessibilityText": "",
+    "sourceRefs": [
+      "VN10"
+    ],
+    "reviewStatus": "SOURCE_CHECKED_BY_AGENT",
+    "authorId": "codex",
+    "createdAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "publishedVersionId": "demo-1",
+    "rubric": {
+      "answers": [
+        "21"
+      ],
+      "explanation": "Tổng kết về đại hội tháng 12/1965 ghi nhận 21 người."
+    }
+  }
+]

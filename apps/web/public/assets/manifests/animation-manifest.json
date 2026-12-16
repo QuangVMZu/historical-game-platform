@@ -1,0 +1,5645 @@
+[
+  {
+    "id": "MILITIA-IDLE-0",
+    "asset": "MILITIA",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-ACTIVE-0",
+    "asset": "MILITIA",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-DEPLOY-0",
+    "asset": "MILITIA",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-UPGRADE-0",
+    "asset": "MILITIA",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-SELECTED-0",
+    "asset": "MILITIA",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MILITIA-IMPAIRED-0",
+    "asset": "MILITIA",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MILITIA-RECOVER-0",
+    "asset": "MILITIA",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-IDLE-1",
+    "asset": "MILITIA",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-ACTIVE-1",
+    "asset": "MILITIA",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-DEPLOY-1",
+    "asset": "MILITIA",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-UPGRADE-1",
+    "asset": "MILITIA",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-SELECTED-1",
+    "asset": "MILITIA",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MILITIA-IMPAIRED-1",
+    "asset": "MILITIA",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MILITIA-RECOVER-1",
+    "asset": "MILITIA",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-IDLE-2",
+    "asset": "MILITIA",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-ACTIVE-2",
+    "asset": "MILITIA",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-DEPLOY-2",
+    "asset": "MILITIA",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-UPGRADE-2",
+    "asset": "MILITIA",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MILITIA-SELECTED-2",
+    "asset": "MILITIA",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MILITIA-IMPAIRED-2",
+    "asset": "MILITIA",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MILITIA-RECOVER-2",
+    "asset": "MILITIA",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-IDLE-0",
+    "asset": "REGULAR",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-ACTIVE-0",
+    "asset": "REGULAR",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-DEPLOY-0",
+    "asset": "REGULAR",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-UPGRADE-0",
+    "asset": "REGULAR",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-SELECTED-0",
+    "asset": "REGULAR",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "REGULAR-IMPAIRED-0",
+    "asset": "REGULAR",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "REGULAR-RECOVER-0",
+    "asset": "REGULAR",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-IDLE-1",
+    "asset": "REGULAR",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-ACTIVE-1",
+    "asset": "REGULAR",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-DEPLOY-1",
+    "asset": "REGULAR",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-UPGRADE-1",
+    "asset": "REGULAR",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-SELECTED-1",
+    "asset": "REGULAR",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "REGULAR-IMPAIRED-1",
+    "asset": "REGULAR",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "REGULAR-RECOVER-1",
+    "asset": "REGULAR",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-IDLE-2",
+    "asset": "REGULAR",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-ACTIVE-2",
+    "asset": "REGULAR",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-DEPLOY-2",
+    "asset": "REGULAR",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-UPGRADE-2",
+    "asset": "REGULAR",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "REGULAR-SELECTED-2",
+    "asset": "REGULAR",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "REGULAR-IMPAIRED-2",
+    "asset": "REGULAR",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "REGULAR-RECOVER-2",
+    "asset": "REGULAR",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-IDLE-0",
+    "asset": "GUERRILLA",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-ACTIVE-0",
+    "asset": "GUERRILLA",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-DEPLOY-0",
+    "asset": "GUERRILLA",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-UPGRADE-0",
+    "asset": "GUERRILLA",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-SELECTED-0",
+    "asset": "GUERRILLA",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "GUERRILLA-IMPAIRED-0",
+    "asset": "GUERRILLA",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "GUERRILLA-RECOVER-0",
+    "asset": "GUERRILLA",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-IDLE-1",
+    "asset": "GUERRILLA",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-ACTIVE-1",
+    "asset": "GUERRILLA",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-DEPLOY-1",
+    "asset": "GUERRILLA",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-UPGRADE-1",
+    "asset": "GUERRILLA",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-SELECTED-1",
+    "asset": "GUERRILLA",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "GUERRILLA-IMPAIRED-1",
+    "asset": "GUERRILLA",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "GUERRILLA-RECOVER-1",
+    "asset": "GUERRILLA",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-IDLE-2",
+    "asset": "GUERRILLA",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-ACTIVE-2",
+    "asset": "GUERRILLA",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-DEPLOY-2",
+    "asset": "GUERRILLA",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-UPGRADE-2",
+    "asset": "GUERRILLA",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "GUERRILLA-SELECTED-2",
+    "asset": "GUERRILLA",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "GUERRILLA-IMPAIRED-2",
+    "asset": "GUERRILLA",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "GUERRILLA-RECOVER-2",
+    "asset": "GUERRILLA",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-IDLE-0",
+    "asset": "ARMOR",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-ACTIVE-0",
+    "asset": "ARMOR",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-DEPLOY-0",
+    "asset": "ARMOR",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-UPGRADE-0",
+    "asset": "ARMOR",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-SELECTED-0",
+    "asset": "ARMOR",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ARMOR-IMPAIRED-0",
+    "asset": "ARMOR",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ARMOR-RECOVER-0",
+    "asset": "ARMOR",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-IDLE-1",
+    "asset": "ARMOR",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-ACTIVE-1",
+    "asset": "ARMOR",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-DEPLOY-1",
+    "asset": "ARMOR",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-UPGRADE-1",
+    "asset": "ARMOR",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-SELECTED-1",
+    "asset": "ARMOR",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ARMOR-IMPAIRED-1",
+    "asset": "ARMOR",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ARMOR-RECOVER-1",
+    "asset": "ARMOR",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-IDLE-2",
+    "asset": "ARMOR",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-ACTIVE-2",
+    "asset": "ARMOR",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-DEPLOY-2",
+    "asset": "ARMOR",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-UPGRADE-2",
+    "asset": "ARMOR",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ARMOR-SELECTED-2",
+    "asset": "ARMOR",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ARMOR-IMPAIRED-2",
+    "asset": "ARMOR",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ARMOR-RECOVER-2",
+    "asset": "ARMOR",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-IDLE-0",
+    "asset": "MORTAR",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-ACTIVE-0",
+    "asset": "MORTAR",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-DEPLOY-0",
+    "asset": "MORTAR",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-UPGRADE-0",
+    "asset": "MORTAR",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-SELECTED-0",
+    "asset": "MORTAR",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MORTAR-IMPAIRED-0",
+    "asset": "MORTAR",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MORTAR-RECOVER-0",
+    "asset": "MORTAR",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-IDLE-1",
+    "asset": "MORTAR",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-ACTIVE-1",
+    "asset": "MORTAR",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-DEPLOY-1",
+    "asset": "MORTAR",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-UPGRADE-1",
+    "asset": "MORTAR",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-SELECTED-1",
+    "asset": "MORTAR",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MORTAR-IMPAIRED-1",
+    "asset": "MORTAR",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MORTAR-RECOVER-1",
+    "asset": "MORTAR",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-IDLE-2",
+    "asset": "MORTAR",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-ACTIVE-2",
+    "asset": "MORTAR",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-DEPLOY-2",
+    "asset": "MORTAR",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-UPGRADE-2",
+    "asset": "MORTAR",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MORTAR-SELECTED-2",
+    "asset": "MORTAR",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MORTAR-IMPAIRED-2",
+    "asset": "MORTAR",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MORTAR-RECOVER-2",
+    "asset": "MORTAR",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-IDLE-0",
+    "asset": "AIR_GUARD",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-ACTIVE-0",
+    "asset": "AIR_GUARD",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-DEPLOY-0",
+    "asset": "AIR_GUARD",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-UPGRADE-0",
+    "asset": "AIR_GUARD",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-SELECTED-0",
+    "asset": "AIR_GUARD",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "AIR_GUARD-IMPAIRED-0",
+    "asset": "AIR_GUARD",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "AIR_GUARD-RECOVER-0",
+    "asset": "AIR_GUARD",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-IDLE-1",
+    "asset": "AIR_GUARD",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-ACTIVE-1",
+    "asset": "AIR_GUARD",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-DEPLOY-1",
+    "asset": "AIR_GUARD",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-UPGRADE-1",
+    "asset": "AIR_GUARD",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-SELECTED-1",
+    "asset": "AIR_GUARD",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "AIR_GUARD-IMPAIRED-1",
+    "asset": "AIR_GUARD",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "AIR_GUARD-RECOVER-1",
+    "asset": "AIR_GUARD",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-IDLE-2",
+    "asset": "AIR_GUARD",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-ACTIVE-2",
+    "asset": "AIR_GUARD",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-DEPLOY-2",
+    "asset": "AIR_GUARD",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-UPGRADE-2",
+    "asset": "AIR_GUARD",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "AIR_GUARD-SELECTED-2",
+    "asset": "AIR_GUARD",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "AIR_GUARD-IMPAIRED-2",
+    "asset": "AIR_GUARD",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "AIR_GUARD-RECOVER-2",
+    "asset": "AIR_GUARD",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-IDLE-0",
+    "asset": "BREAKER",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-ACTIVE-0",
+    "asset": "BREAKER",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-DEPLOY-0",
+    "asset": "BREAKER",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-UPGRADE-0",
+    "asset": "BREAKER",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-SELECTED-0",
+    "asset": "BREAKER",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "BREAKER-IMPAIRED-0",
+    "asset": "BREAKER",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "BREAKER-RECOVER-0",
+    "asset": "BREAKER",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-IDLE-1",
+    "asset": "BREAKER",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-ACTIVE-1",
+    "asset": "BREAKER",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-DEPLOY-1",
+    "asset": "BREAKER",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-UPGRADE-1",
+    "asset": "BREAKER",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-SELECTED-1",
+    "asset": "BREAKER",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "BREAKER-IMPAIRED-1",
+    "asset": "BREAKER",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "BREAKER-RECOVER-1",
+    "asset": "BREAKER",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-IDLE-2",
+    "asset": "BREAKER",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-ACTIVE-2",
+    "asset": "BREAKER",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HIT",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-DEPLOY-2",
+    "asset": "BREAKER",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-UPGRADE-2",
+    "asset": "BREAKER",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "BREAKER-SELECTED-2",
+    "asset": "BREAKER",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "BREAKER-IMPAIRED-2",
+    "asset": "BREAKER",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "BREAKER-RECOVER-2",
+    "asset": "BREAKER",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-IDLE-0",
+    "asset": "LOGISTICS",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-ACTIVE-0",
+    "asset": "LOGISTICS",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "SUPPLY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-DEPLOY-0",
+    "asset": "LOGISTICS",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-UPGRADE-0",
+    "asset": "LOGISTICS",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-SELECTED-0",
+    "asset": "LOGISTICS",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "LOGISTICS-IMPAIRED-0",
+    "asset": "LOGISTICS",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "LOGISTICS-RECOVER-0",
+    "asset": "LOGISTICS",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-IDLE-1",
+    "asset": "LOGISTICS",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-ACTIVE-1",
+    "asset": "LOGISTICS",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "SUPPLY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-DEPLOY-1",
+    "asset": "LOGISTICS",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-UPGRADE-1",
+    "asset": "LOGISTICS",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-SELECTED-1",
+    "asset": "LOGISTICS",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "LOGISTICS-IMPAIRED-1",
+    "asset": "LOGISTICS",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "LOGISTICS-RECOVER-1",
+    "asset": "LOGISTICS",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-IDLE-2",
+    "asset": "LOGISTICS",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-ACTIVE-2",
+    "asset": "LOGISTICS",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "SUPPLY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-DEPLOY-2",
+    "asset": "LOGISTICS",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-UPGRADE-2",
+    "asset": "LOGISTICS",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "LOGISTICS-SELECTED-2",
+    "asset": "LOGISTICS",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "LOGISTICS-IMPAIRED-2",
+    "asset": "LOGISTICS",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "LOGISTICS-RECOVER-2",
+    "asset": "LOGISTICS",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-IDLE-0",
+    "asset": "MEDICAL",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-ACTIVE-0",
+    "asset": "MEDICAL",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HEAL",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-DEPLOY-0",
+    "asset": "MEDICAL",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-UPGRADE-0",
+    "asset": "MEDICAL",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-SELECTED-0",
+    "asset": "MEDICAL",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MEDICAL-IMPAIRED-0",
+    "asset": "MEDICAL",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MEDICAL-RECOVER-0",
+    "asset": "MEDICAL",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-IDLE-1",
+    "asset": "MEDICAL",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-ACTIVE-1",
+    "asset": "MEDICAL",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HEAL",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-DEPLOY-1",
+    "asset": "MEDICAL",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-UPGRADE-1",
+    "asset": "MEDICAL",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-SELECTED-1",
+    "asset": "MEDICAL",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MEDICAL-IMPAIRED-1",
+    "asset": "MEDICAL",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MEDICAL-RECOVER-1",
+    "asset": "MEDICAL",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-IDLE-2",
+    "asset": "MEDICAL",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-ACTIVE-2",
+    "asset": "MEDICAL",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "HEAL",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-DEPLOY-2",
+    "asset": "MEDICAL",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-UPGRADE-2",
+    "asset": "MEDICAL",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "MEDICAL-SELECTED-2",
+    "asset": "MEDICAL",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "MEDICAL-IMPAIRED-2",
+    "asset": "MEDICAL",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "MEDICAL-RECOVER-2",
+    "asset": "MEDICAL",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-IDLE-0",
+    "asset": "ENGINEERS",
+    "state": "IDLE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-ACTIVE-0",
+    "asset": "ENGINEERS",
+    "state": "ACTIVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "REPAIR",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-DEPLOY-0",
+    "asset": "ENGINEERS",
+    "state": "DEPLOY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-UPGRADE-0",
+    "asset": "ENGINEERS",
+    "state": "UPGRADE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-SELECTED-0",
+    "asset": "ENGINEERS",
+    "state": "SELECTED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ENGINEERS-IMPAIRED-0",
+    "asset": "ENGINEERS",
+    "state": "IMPAIRED",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ENGINEERS-RECOVER-0",
+    "asset": "ENGINEERS",
+    "state": "RECOVER",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-IDLE-1",
+    "asset": "ENGINEERS",
+    "state": "IDLE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-ACTIVE-1",
+    "asset": "ENGINEERS",
+    "state": "ACTIVE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "REPAIR",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-DEPLOY-1",
+    "asset": "ENGINEERS",
+    "state": "DEPLOY",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-UPGRADE-1",
+    "asset": "ENGINEERS",
+    "state": "UPGRADE",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-SELECTED-1",
+    "asset": "ENGINEERS",
+    "state": "SELECTED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ENGINEERS-IMPAIRED-1",
+    "asset": "ENGINEERS",
+    "state": "IMPAIRED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ENGINEERS-RECOVER-1",
+    "asset": "ENGINEERS",
+    "state": "RECOVER",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-IDLE-2",
+    "asset": "ENGINEERS",
+    "state": "IDLE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 8,
+    "loop": true,
+    "cue": "IDLE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-ACTIVE-2",
+    "asset": "ENGINEERS",
+    "state": "ACTIVE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "REPAIR",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-DEPLOY-2",
+    "asset": "ENGINEERS",
+    "state": "DEPLOY",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 14,
+    "loop": false,
+    "cue": "DEPLOY",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-UPGRADE-2",
+    "asset": "ENGINEERS",
+    "state": "UPGRADE",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 12,
+    "loop": false,
+    "cue": "UPGRADE",
+    "next": "IDLE"
+  },
+  {
+    "id": "ENGINEERS-SELECTED-2",
+    "asset": "ENGINEERS",
+    "state": "SELECTED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "SELECTED",
+    "next": "SELECTED"
+  },
+  {
+    "id": "ENGINEERS-IMPAIRED-2",
+    "asset": "ENGINEERS",
+    "state": "IMPAIRED",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "fps": 5,
+    "loop": true,
+    "cue": "IMPAIRED",
+    "next": "IMPAIRED"
+  },
+  {
+    "id": "ENGINEERS-RECOVER-2",
+    "asset": "ENGINEERS",
+    "state": "RECOVER",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fps": 10,
+    "loop": false,
+    "cue": "RECOVER",
+    "next": "IDLE"
+  },
+  {
+    "id": "FOOT-MOVE-0",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-0",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-1",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-1",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-2",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-2",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-3",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-3",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-4",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-4",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-5",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-5",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-6",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-6",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "FOOT-MOVE-7",
+    "asset": "FOOT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "FOOT-TURN-7",
+    "asset": "FOOT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-0",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-0",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-1",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-1",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-2",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-2",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-3",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-3",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-4",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-4",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-5",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-5",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-6",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-6",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "SCOUT-MOVE-7",
+    "asset": "SCOUT",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "WALK",
+    "next": "MOVE"
+  },
+  {
+    "id": "SCOUT-TURN-7",
+    "asset": "SCOUT",
+    "state": "TURN",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-0",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-0",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-1",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-1",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-2",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-2",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-3",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-3",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-4",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-4",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-5",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-5",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-6",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-6",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "WHEEL-MOVE-7",
+    "asset": "WHEEL",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "WHEEL-TURN-7",
+    "asset": "WHEEL",
+    "state": "TURN",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-0",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-0",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-1",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-1",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-2",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-2",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-3",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-3",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-4",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-4",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-5",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-5",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-6",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-6",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "TRACK-MOVE-7",
+    "asset": "TRACK",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "DRIVE",
+    "next": "MOVE"
+  },
+  {
+    "id": "TRACK-TURN-7",
+    "asset": "TRACK",
+    "state": "TURN",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-0",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-0",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-1",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-1",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 1,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-2",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-2",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 2,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-3",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-3",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 3,
+    "frames": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-4",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-4",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 4,
+    "frames": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-5",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-5",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 5,
+    "frames": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-6",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-6",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 6,
+    "frames": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "AIR-MOVE-7",
+    "asset": "AIR",
+    "state": "MOVE",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "FLIGHT",
+    "next": "MOVE"
+  },
+  {
+    "id": "AIR-TURN-7",
+    "asset": "AIR",
+    "state": "TURN",
+    "level": 1,
+    "direction": 7,
+    "frames": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fps": 12,
+    "loop": true,
+    "cue": "TURN",
+    "next": "TURN"
+  },
+  {
+    "id": "BASE-HEALTHY-0",
+    "asset": "BASE",
+    "state": "HEALTHY",
+    "level": 1,
+    "direction": 0,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "HEALTHY",
+    "next": "HEALTHY"
+  },
+  {
+    "id": "BASE-DAMAGED-1",
+    "asset": "BASE",
+    "state": "DAMAGED",
+    "level": 2,
+    "direction": 0,
+    "frames": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "DAMAGED",
+    "next": "DAMAGED"
+  },
+  {
+    "id": "BASE-CRITICAL-2",
+    "asset": "BASE",
+    "state": "CRITICAL",
+    "level": 3,
+    "direction": 0,
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "fps": 10,
+    "loop": true,
+    "cue": "CRITICAL",
+    "next": "CRITICAL"
+  }
+]

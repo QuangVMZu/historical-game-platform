@@ -1,0 +1,242 @@
+[
+  {
+    "correct": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "ops": [
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 2,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 6,
+        "kind": "ARMOR"
+      },
+      {
+        "w": 0,
+        "type": "UPGRADE",
+        "site": 2
+      },
+      {
+        "w": 1,
+        "type": "UPGRADE",
+        "site": 2
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 3,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 5,
+        "kind": "MORTAR"
+      },
+      {
+        "w": 3,
+        "type": "BUY",
+        "site": 1,
+        "kind": "BREAKER"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 7,
+        "kind": "AIR_GUARD"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 0,
+        "kind": "GUERRILLA"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 4,
+        "kind": "MILITIA"
+      }
+    ],
+    "hp": 100
+  },
+  {
+    "correct": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "ops": [
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 4,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 7,
+        "kind": "ARMOR"
+      },
+      {
+        "w": 1,
+        "type": "BUY",
+        "site": 5,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 1,
+        "type": "UPGRADE",
+        "site": 4
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 0,
+        "kind": "MORTAR"
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 8,
+        "kind": "BREAKER"
+      },
+      {
+        "w": 3,
+        "type": "BUY",
+        "site": 9,
+        "kind": "AIR_GUARD"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 6,
+        "kind": "GUERRILLA"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 2,
+        "kind": "MILITIA"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 3,
+        "kind": "MEDICAL"
+      }
+    ],
+    "hp": 92
+  },
+  {
+    "correct": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "ops": [
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 4,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 0,
+        "type": "BUY",
+        "site": 8,
+        "kind": "ARMOR"
+      },
+      {
+        "w": 0,
+        "type": "UPGRADE",
+        "site": 4
+      },
+      {
+        "w": 1,
+        "type": "UPGRADE",
+        "site": 4
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 7,
+        "kind": "REGULAR"
+      },
+      {
+        "w": 2,
+        "type": "BUY",
+        "site": 2,
+        "kind": "MORTAR"
+      },
+      {
+        "w": 3,
+        "type": "BUY",
+        "site": 0,
+        "kind": "BREAKER"
+      },
+      {
+        "w": 3,
+        "type": "UPGRADE",
+        "site": 2
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 5,
+        "kind": "AIR_GUARD"
+      },
+      {
+        "w": 4,
+        "type": "BUY",
+        "site": 1,
+        "kind": "GUERRILLA"
+      }
+    ],
+    "hp": 92
+  }
+]
